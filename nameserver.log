@@ -1,0 +1,1773 @@
+[2025-11-18 21:26:25] [INFO] Name Server starting on port 9999
+[2025-11-18 21:26:25] [INFO] LRU cache initialized with max_size=100
+[2025-11-18 21:26:25] [INFO] Loading registered users from disk...
+[2025-11-18 21:26:25] [DEBUG] === LOAD USERS START ===
+[2025-11-18 21:26:25] [INFO] No user database file found, starting fresh
+[2025-11-18 21:26:25] [INFO] Users loaded successfully (0 users)
+[2025-11-18 21:26:25] [INFO] Loading metadata from disk...
+[2025-11-18 21:26:25] [DEBUG] === LOAD METADATA START ===
+[2025-11-18 21:26:25] [DEBUG] Loading 33 files from metadata
+[2025-11-18 21:26:25] [DEBUG] Created placeholder SS: 127.0.0.1:8001 (not yet registered)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: info_test.txt (index=766)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Created placeholder SS: 127.0.0.1:8000 (not yet registered)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: file (index=805)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: c.txt (index=214)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: e.txt (index=472)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: test27.txt (index=540)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: test25.txt (index=282)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: test24.txt (index=153)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: a.txt (index=980)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: g.txt (index=730)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: j.txt (index=93)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: l.txt (index=351)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: "" (index=713)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: concurrent.txt (index=790)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: test.txt (index=435)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: j.txt.undo (index=833)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: h.txt.undo (index=255)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: mouse.txt (index=988)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: mouse.txt.undo (index=544)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: z.text (index=562)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: test.txt.undo (index=599)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: z.text.undo (index=566)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: nuh_uh.txt (index=186)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: x.txt (index=875)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: S.txt (index=198)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: f.txt (index=601)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: file.txt (index=115)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: file.txt.undo (index=279)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: s.txt (index=230)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: s.txt.undo (index=362)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: G.TXT (index=602)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: G.TXT.undo (index=862)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: temp.txt (index=1001)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:26:25] [DEBUG] Added file to hash table: LMAO.txt (index=604)
+[2025-11-18 21:26:25] [DEBUG] Loaded metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:26:25] [INFO] Metadata loaded successfully: 33 files
+[2025-11-18 21:26:25] [DEBUG] === LOAD METADATA END ===
+[2025-11-18 21:26:25] [INFO] Metadata loaded successfully (33 files)
+[2025-11-18 21:26:25] [INFO] Name Server listening on port 9999
+[2025-11-18 21:26:54] [INFO] New connection from 127.0.0.1:43828
+[2025-11-18 21:26:54] [INFO] [REQ] NameServer: [127.0.0.1:43828] [N/A] CMD=101 PAYLOAD=127.0.0.1|9999|8000|s.txt.undo,g.txt,j.txt.undo,j.txt,file,LMAO.txt,s.txt,file.txt.undo,test.txt.undo,nuh_uh.txt,mouse.txt,file.txt,c.txt,G.TXT.undo,e.txt,test27.txt,f.txt,G.TXT,test25.txt,test.txt,z.text,test24.txt,LMAO.txt.undo,x.txt,mouse.txt.undo,a.txt,z.text.undo,temp.txt,concurrent.txt,l.txt|
+[2025-11-18 21:26:54] [INFO] Storage Server Registration: IP=127.0.0.1, NM_PORT=9999, CLIENT_PORT=8000
+[2025-11-18 21:26:54] [INFO] Dead SS reconnecting: 127.0.0.1:9999 (client port: 8000)
+[2025-11-18 21:26:54] [INFO] Updating existing SS entry at index 1
+[2025-11-18 21:26:54] [INFO] Storage Server registered: 127.0.0.1:9999 (client port: 8000) at index 1
+[2025-11-18 21:26:54] [WARN] File already indexed: s.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: g.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: j.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: j.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: file (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: LMAO.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: s.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: file.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: test.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: nuh_uh.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: mouse.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: file.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: c.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: G.TXT.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: e.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: test27.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: f.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: G.TXT (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: test25.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: test.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: z.text (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: test24.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [DEBUG] Added file to hash table: LMAO.txt.undo (index=160)
+[2025-11-18 21:26:54] [INFO] File indexed: LMAO.txt.undo on SS 127.0.0.1:8000
+[2025-11-18 21:26:54] [WARN] File already indexed: x.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: mouse.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: a.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: z.text.undo (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: temp.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: concurrent.txt (skipping duplicate from SS registration)
+[2025-11-18 21:26:54] [WARN] File already indexed: l.txt (skipping duplicate from SS registration)
+[2025-11-18 21:27:15] [INFO] New connection from 127.0.0.1:60498
+[2025-11-18 21:27:15] [INFO] [REQ] NameServer: [127.0.0.1:60498] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:27:15] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:27:15] [DEBUG] Saving new user to disk: Saloni
+[2025-11-18 21:27:15] [DEBUG] User saved to disk: Saloni
+[2025-11-18 21:27:15] [INFO] New user registered and persisted: Saloni
+[2025-11-18 21:27:15] [INFO] Client registered: Saloni (Total clients: 1)
+[2025-11-18 21:27:17] [INFO] New connection from 127.0.0.1:60504
+[2025-11-18 21:27:17] [INFO] [REQ] NameServer: [127.0.0.1:60504] [N/A] CMD=103 PAYLOAD=Saloni||
+[2025-11-18 21:27:17] [INFO] VIEW request from user: Saloni (long=0, all=0)
+[2025-11-18 21:27:17] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:27:17] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:27:17] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:27:17] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:27:17] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:27:17] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:27:17] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:27:17] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:27:17] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:27:17] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:27:17] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:27:17] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:27:17] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:27:17] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:17] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:27:43] [INFO] New connection from 127.0.0.1:54908
+[2025-11-18 21:27:43] [INFO] [REQ] NameServer: [127.0.0.1:54908] [N/A] CMD=103 PAYLOAD=Saloni|-DKFNSKJDNFDS|
+[2025-11-18 21:27:43] [INFO] VIEW request from user: Saloni (long=0, all=0)
+[2025-11-18 21:27:43] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:27:43] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:27:43] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:27:43] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:27:43] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:27:43] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:27:43] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:27:43] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:27:43] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:27:43] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:27:43] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:27:43] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:27:43] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:27:43] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:43] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:27:51] [INFO] New connection from 127.0.0.1:36976
+[2025-11-18 21:27:51] [INFO] [REQ] NameServer: [127.0.0.1:36976] [N/A] CMD=103 PAYLOAD=Saloni|-a|
+[2025-11-18 21:27:51] [INFO] VIEW request from user: Saloni (long=0, all=1)
+[2025-11-18 21:27:51] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:27:51] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:27:51] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:27:51] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:27:51] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:27:51] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:27:51] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:27:51] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:27:51] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:27:51] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:27:51] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:27:51] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:27:51] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:27:51] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:51] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:27:54] [INFO] New connection from 127.0.0.1:36990
+[2025-11-18 21:27:54] [INFO] [REQ] NameServer: [127.0.0.1:36990] [N/A] CMD=103 PAYLOAD=Saloni|-l|
+[2025-11-18 21:27:54] [INFO] VIEW request from user: Saloni (long=1, all=0)
+[2025-11-18 21:27:54] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:27:54] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:27:54] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:27:54] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:27:54] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:27:54] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:27:54] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:27:54] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:27:54] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:27:54] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:27:54] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:27:54] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:27:54] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:27:54] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:27:54] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:28:08] [INFO] New connection from 127.0.0.1:40474
+[2025-11-18 21:28:08] [INFO] [REQ] NameServer: [127.0.0.1:40474] [N/A] CMD=103 PAYLOAD=Saloni|-al|
+[2025-11-18 21:28:08] [INFO] VIEW request from user: Saloni (long=1, all=1)
+[2025-11-18 21:28:08] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:28:08] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:28:08] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:28:08] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:28:08] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:28:08] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:28:08] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:28:08] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:28:08] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:28:08] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:28:08] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:28:08] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:28:08] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:28:08] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:28:08] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:29:02] [INFO] New connection from 127.0.0.1:60346
+[2025-11-18 21:29:02] [INFO] [REQ] NameServer: [127.0.0.1:60346] [N/A] CMD=105 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:29:02] [INFO] CREATE request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:29:02] [DEBUG] File not found in hash table: monkey.txt
+[2025-11-18 21:29:02] [DEBUG] Added file to hash table: monkey.txt (index=614)
+[2025-11-18 21:29:02] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:29:02] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:29:02] [INFO] Created file monkey.txt on SS replica 1 (index=1): 127.0.0.1:8000
+[2025-11-18 21:29:02] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:29:02] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:29:02] [INFO] File monkey.txt created successfully on 1 replicas
+[2025-11-18 21:29:02] [INFO] Queried file size for monkey.txt: 0 bytes
+[2025-11-18 21:29:02] [INFO] File indexed: monkey.txt owner=Saloni replicas=1 size=0 bytes
+[2025-11-18 21:29:02] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:29:02] [DEBUG] Writing 35 files to metadata
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:29:02] [DEBUG] Saved metadata for file: monkey.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:29:02] [INFO] Metadata saved successfully: 35 files
+[2025-11-18 21:29:02] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:29:09] [INFO] New connection from 127.0.0.1:35242
+[2025-11-18 21:29:09] [INFO] [REQ] NameServer: [127.0.0.1:35242] [N/A] CMD=104 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:29:09] [INFO] READ request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:29:09] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:29:09] [INFO] Sending READ response: monkey.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:29:33] [INFO] New connection from 127.0.0.1:47700
+[2025-11-18 21:29:33] [INFO] [REQ] NameServer: [127.0.0.1:47700] [N/A] CMD=103 PAYLOAD=Saloni||
+[2025-11-18 21:29:33] [INFO] VIEW request from user: Saloni (long=0, all=0)
+[2025-11-18 21:29:33] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:29:33] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:29:33] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:29:33] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:29:33] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:29:33] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:29:33] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:29:33] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:29:33] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:29:33] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:29:33] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:29:33] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:29:33] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:29:33] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [DEBUG] Queried stats for monkey.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:33] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:29:40] [INFO] New connection from 127.0.0.1:43804
+[2025-11-18 21:29:40] [INFO] [REQ] NameServer: [127.0.0.1:43804] [N/A] CMD=103 PAYLOAD=Saloni|-l|
+[2025-11-18 21:29:40] [INFO] VIEW request from user: Saloni (long=1, all=0)
+[2025-11-18 21:29:40] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:29:40] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:29:40] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:29:40] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:29:40] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:29:40] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:29:40] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:29:40] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:29:40] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:29:40] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:29:40] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:29:40] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:29:40] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:29:40] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [DEBUG] Queried stats for monkey.txt: size=0, words=0, chars=0
+[2025-11-18 21:29:40] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:29:53] [INFO] New connection from 127.0.0.1:44226
+[2025-11-18 21:29:53] [INFO] [REQ] NameServer: [127.0.0.1:44226] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|0|
+[2025-11-18 21:29:53] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=0
+[2025-11-18 21:29:53] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:29:53] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:30:12] [INFO] New connection from 127.0.0.1:52146
+[2025-11-18 21:30:12] [INFO] [REQ] NameServer: [127.0.0.1:52146] [N/A] CMD=104 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:30:12] [INFO] READ request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:30:12] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:30:12] [INFO] Sending READ response: monkey.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:30:46] [INFO] New connection from 127.0.0.1:38844
+[2025-11-18 21:30:46] [INFO] [REQ] NameServer: [127.0.0.1:38844] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|1|
+[2025-11-18 21:30:46] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=1
+[2025-11-18 21:30:46] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:30:46] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:31:05] [INFO] New connection from 127.0.0.1:44866
+[2025-11-18 21:31:05] [INFO] [REQ] NameServer: [127.0.0.1:44866] [N/A] CMD=104 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:31:05] [INFO] READ request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:31:05] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:31:05] [INFO] Sending READ response: monkey.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:31:25] [INFO] New connection from 127.0.0.1:51790
+[2025-11-18 21:31:25] [INFO] [REQ] NameServer: [127.0.0.1:51790] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|2|
+[2025-11-18 21:31:25] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=2
+[2025-11-18 21:31:25] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:31:25] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:31:39] [INFO] New connection from 127.0.0.1:42616
+[2025-11-18 21:31:39] [INFO] [REQ] NameServer: [127.0.0.1:42616] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|1|
+[2025-11-18 21:31:39] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=1
+[2025-11-18 21:31:39] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:31:39] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:31:56] [INFO] New connection from 127.0.0.1:46470
+[2025-11-18 21:31:56] [INFO] [REQ] NameServer: [127.0.0.1:46470] [N/A] CMD=104 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:31:56] [INFO] READ request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:31:56] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:31:56] [INFO] Sending READ response: monkey.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:32:10] [INFO] New connection from 127.0.0.1:40996
+[2025-11-18 21:32:10] [INFO] [REQ] NameServer: [127.0.0.1:40996] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|0|
+[2025-11-18 21:32:10] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=0
+[2025-11-18 21:32:10] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:32:10] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:32:54] [INFO] New connection from 127.0.0.1:38924
+[2025-11-18 21:32:54] [INFO] [REQ] NameServer: [127.0.0.1:38924] [N/A] CMD=104 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:32:54] [INFO] READ request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:32:54] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:32:54] [INFO] Sending READ response: monkey.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:41:12] [INFO] New connection from 127.0.0.1:60518
+[2025-11-18 21:41:12] [INFO] [REQ] NameServer: [127.0.0.1:60518] [N/A] CMD=105 PAYLOAD=god.txt|Saloni|
+[2025-11-18 21:41:12] [INFO] CREATE request: filename=god.txt, user=Saloni
+[2025-11-18 21:41:12] [DEBUG] File not found in hash table: god.txt
+[2025-11-18 21:41:12] [DEBUG] Added file to hash table: god.txt (index=525)
+[2025-11-18 21:41:12] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:41:12] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:41:12] [INFO] Created file god.txt on SS replica 1 (index=1): 127.0.0.1:8000
+[2025-11-18 21:41:12] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:41:12] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:41:12] [INFO] File god.txt created successfully on 1 replicas
+[2025-11-18 21:41:12] [INFO] Queried file size for god.txt: 0 bytes
+[2025-11-18 21:41:12] [INFO] File indexed: god.txt owner=Saloni replicas=1 size=0 bytes
+[2025-11-18 21:41:12] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:41:12] [DEBUG] Writing 36 files to metadata
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: monkey.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:41:12] [INFO] Metadata saved successfully: 36 files
+[2025-11-18 21:41:12] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:41:20] [INFO] New connection from 127.0.0.1:50972
+[2025-11-18 21:41:20] [INFO] [REQ] NameServer: [127.0.0.1:50972] [N/A] CMD=106 PAYLOAD=god.txt|Saloni|0|
+[2025-11-18 21:41:20] [INFO] WRITE_LOCK request: filename=god.txt, user=Saloni, sentence=0
+[2025-11-18 21:41:20] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:41:20] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:41:58] [INFO] New connection from 127.0.0.1:48274
+[2025-11-18 21:41:58] [INFO] [REQ] NameServer: [127.0.0.1:48274] [N/A] CMD=104 PAYLOAD=god.txt|Saloni|
+[2025-11-18 21:41:58] [INFO] READ request: filename=god.txt, user=Saloni
+[2025-11-18 21:41:58] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:41:58] [INFO] Sending READ response: god.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:42:12] [INFO] New connection from 127.0.0.1:59204
+[2025-11-18 21:42:12] [INFO] [REQ] NameServer: [127.0.0.1:59204] [N/A] CMD=106 PAYLOAD=god.txt|Saloni|0|
+[2025-11-18 21:42:12] [INFO] WRITE_LOCK request: filename=god.txt, user=Saloni, sentence=0
+[2025-11-18 21:42:12] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:42:12] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:42:34] [INFO] New connection from 127.0.0.1:47220
+[2025-11-18 21:42:34] [INFO] [REQ] NameServer: [127.0.0.1:47220] [N/A] CMD=104 PAYLOAD=god.txt|Saloni|
+[2025-11-18 21:42:34] [INFO] READ request: filename=god.txt, user=Saloni
+[2025-11-18 21:42:34] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:42:34] [INFO] Sending READ response: god.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:43:45] [INFO] New connection from 127.0.0.1:45534
+[2025-11-18 21:43:45] [INFO] [REQ] NameServer: [127.0.0.1:45534] [N/A] CMD=106 PAYLOAD=monkey.txt|Saloni|1|
+[2025-11-18 21:43:45] [INFO] WRITE_LOCK request: filename=monkey.txt, user=Saloni, sentence=1
+[2025-11-18 21:43:45] [DEBUG] Found file in hash table: monkey.txt
+[2025-11-18 21:43:45] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:44:16] [INFO] New connection from 127.0.0.1:43944
+[2025-11-18 21:44:16] [INFO] [REQ] NameServer: [127.0.0.1:43944] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:44:16] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:44:16] [DEBUG] User already registered: Saloni
+[2025-11-18 21:44:16] [INFO] Client registered: Saloni (Total clients: 2)
+[2025-11-18 21:44:24] [INFO] New connection from 127.0.0.1:54510
+[2025-11-18 21:44:24] [INFO] [REQ] NameServer: [127.0.0.1:54510] [N/A] CMD=106 PAYLOAD=god.txt|Saloni|1|
+[2025-11-18 21:44:24] [INFO] WRITE_LOCK request: filename=god.txt, user=Saloni, sentence=1
+[2025-11-18 21:44:24] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:44:24] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:45:04] [INFO] New connection from 127.0.0.1:35686
+[2025-11-18 21:45:04] [INFO] [REQ] NameServer: [127.0.0.1:35686] [N/A] CMD=104 PAYLOAD=god.txt|Saloni|
+[2025-11-18 21:45:04] [INFO] READ request: filename=god.txt, user=Saloni
+[2025-11-18 21:45:04] [DEBUG] Found file in hash table: god.txt
+[2025-11-18 21:45:04] [INFO] Sending READ response: god.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:45:41] [INFO] New connection from 127.0.0.1:51822
+[2025-11-18 21:45:41] [INFO] [REQ] NameServer: [127.0.0.1:51822] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:45:41] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:45:41] [DEBUG] User already registered: Saloni
+[2025-11-18 21:45:41] [INFO] Client registered: Saloni (Total clients: 3)
+[2025-11-18 21:45:54] [INFO] New connection from 127.0.0.1:50598
+[2025-11-18 21:45:54] [INFO] [REQ] NameServer: [127.0.0.1:50598] [N/A] CMD=105 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:45:54] [INFO] CREATE request: filename=god2.txt, user=Saloni
+[2025-11-18 21:45:54] [DEBUG] File not found in hash table: god2.txt
+[2025-11-18 21:45:54] [DEBUG] Added file to hash table: god2.txt (index=799)
+[2025-11-18 21:45:54] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:45:54] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:45:54] [INFO] Created file god2.txt on SS replica 1 (index=1): 127.0.0.1:8000
+[2025-11-18 21:45:54] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:45:54] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:45:54] [INFO] File god2.txt created successfully on 1 replicas
+[2025-11-18 21:45:54] [INFO] Queried file size for god2.txt: 0 bytes
+[2025-11-18 21:45:54] [INFO] File indexed: god2.txt owner=Saloni replicas=1 size=0 bytes
+[2025-11-18 21:45:54] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:45:54] [DEBUG] Writing 37 files to metadata
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: monkey.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:45:54] [INFO] Metadata saved successfully: 37 files
+[2025-11-18 21:45:54] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:46:04] [INFO] New connection from 127.0.0.1:52034
+[2025-11-18 21:46:04] [INFO] [REQ] NameServer: [127.0.0.1:52034] [N/A] CMD=106 PAYLOAD=god2.txt|Saloni|0|
+[2025-11-18 21:46:04] [INFO] WRITE_LOCK request: filename=god2.txt, user=Saloni, sentence=0
+[2025-11-18 21:46:04] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:46:04] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:46:30] [INFO] New connection from 127.0.0.1:54272
+[2025-11-18 21:46:30] [INFO] [REQ] NameServer: [127.0.0.1:54272] [N/A] CMD=104 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:46:30] [INFO] READ request: filename=god2.txt, user=Saloni
+[2025-11-18 21:46:30] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:46:30] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:46:44] [INFO] New connection from 127.0.0.1:60276
+[2025-11-18 21:46:44] [INFO] [REQ] NameServer: [127.0.0.1:60276] [N/A] CMD=106 PAYLOAD=god2.txt|Saloni|0|
+[2025-11-18 21:46:44] [INFO] WRITE_LOCK request: filename=god2.txt, user=Saloni, sentence=0
+[2025-11-18 21:46:44] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:46:44] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:46:59] [INFO] New connection from 127.0.0.1:50410
+[2025-11-18 21:46:59] [INFO] [REQ] NameServer: [127.0.0.1:50410] [N/A] CMD=104 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:46:59] [INFO] READ request: filename=god2.txt, user=Saloni
+[2025-11-18 21:46:59] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:46:59] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:47:14] [INFO] New connection from 127.0.0.1:33164
+[2025-11-18 21:47:14] [INFO] [REQ] NameServer: [127.0.0.1:33164] [N/A] CMD=107 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:47:14] [INFO] UNDO request: filename=god2.txt, user=Saloni
+[2025-11-18 21:47:14] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:47:14] [INFO] UNDO: returning SS 127.0.0.1:8000 to client
+[2025-11-18 21:47:19] [INFO] New connection from 127.0.0.1:38914
+[2025-11-18 21:47:19] [INFO] [REQ] NameServer: [127.0.0.1:38914] [N/A] CMD=104 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:47:19] [INFO] READ request: filename=god2.txt, user=Saloni
+[2025-11-18 21:47:19] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:47:19] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:47:25] [INFO] New connection from 127.0.0.1:38924
+[2025-11-18 21:47:25] [INFO] [REQ] NameServer: [127.0.0.1:38924] [N/A] CMD=107 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:47:25] [INFO] UNDO request: filename=god2.txt, user=Saloni
+[2025-11-18 21:47:25] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:47:25] [INFO] UNDO: returning SS 127.0.0.1:8000 to client
+[2025-11-18 21:47:38] [INFO] New connection from 127.0.0.1:55280
+[2025-11-18 21:47:38] [INFO] [REQ] NameServer: [127.0.0.1:55280] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:47:38] [INFO] INFO request for: god2.txt
+[2025-11-18 21:47:38] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:47:38] [INFO] Queried file size for god2.txt: 11 bytes
+[2025-11-18 21:47:38] [INFO] INFO retrieved for: god2.txt (size: 11 bytes)
+[2025-11-18 21:48:21] [INFO] New connection from 127.0.0.1:55836
+[2025-11-18 21:48:21] [INFO] [REQ] NameServer: [127.0.0.1:55836] [N/A] CMD=104 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:48:21] [INFO] READ request: filename=god2.txt, user=Saloni
+[2025-11-18 21:48:21] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:48:21] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:48:24] [INFO] New connection from 127.0.0.1:55848
+[2025-11-18 21:48:24] [INFO] [REQ] NameServer: [127.0.0.1:55848] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:48:24] [INFO] INFO request for: god2.txt
+[2025-11-18 21:48:24] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:48:24] [INFO] Queried file size for god2.txt: 11 bytes
+[2025-11-18 21:48:24] [INFO] INFO retrieved for: god2.txt (size: 11 bytes)
+[2025-11-18 21:48:34] [INFO] New connection from 127.0.0.1:47168
+[2025-11-18 21:48:34] [INFO] [REQ] NameServer: [127.0.0.1:47168] [N/A] CMD=103 PAYLOAD=Saloni||
+[2025-11-18 21:48:34] [INFO] VIEW request from user: Saloni (long=0, all=0)
+[2025-11-18 21:48:34] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:48:34] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:48:34] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:48:34] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:48:34] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:48:34] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:48:34] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:48:34] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:48:34] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:48:34] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:48:34] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:48:34] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:48:34] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:48:34] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:34] [DEBUG] Queried stats for monkey.txt: size=86, words=16, chars=86
+[2025-11-18 21:48:34] [DEBUG] Queried stats for god.txt: size=45, words=9, chars=45
+[2025-11-18 21:48:34] [DEBUG] Queried stats for god2.txt: size=11, words=3, chars=11
+[2025-11-18 21:48:34] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:48:41] [INFO] New connection from 127.0.0.1:52986
+[2025-11-18 21:48:41] [INFO] [REQ] NameServer: [127.0.0.1:52986] [N/A] CMD=109 PAYLOAD=monkey.txt|Saloni|
+[2025-11-18 21:48:41] [INFO] DELETE request: filename=monkey.txt, user=Saloni
+[2025-11-18 21:48:41] [INFO] File deleted from replica 0 (127.0.0.1:8000)
+[2025-11-18 21:48:41] [DEBUG] File not found in hash table for removal: monkey.txt
+[2025-11-18 21:48:41] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:48:41] [DEBUG] Writing 36 files to metadata
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:48:41] [INFO] Metadata saved successfully: 36 files
+[2025-11-18 21:48:41] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:48:41] [INFO] File deleted: monkey.txt
+[2025-11-18 21:48:43] [INFO] New connection from 127.0.0.1:53000
+[2025-11-18 21:48:43] [INFO] [REQ] NameServer: [127.0.0.1:53000] [N/A] CMD=103 PAYLOAD=Saloni||
+[2025-11-18 21:48:43] [INFO] VIEW request from user: Saloni (long=0, all=0)
+[2025-11-18 21:48:43] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:48:43] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:48:43] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:48:43] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:48:43] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:48:43] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:48:43] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:48:43] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:48:43] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:48:43] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:48:43] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:48:43] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:48:43] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:48:43] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:48:43] [DEBUG] Queried stats for god.txt: size=45, words=9, chars=45
+[2025-11-18 21:48:43] [DEBUG] Queried stats for god2.txt: size=11, words=3, chars=11
+[2025-11-18 21:48:43] [INFO] VIEW list generated for user: Saloni
+[2025-11-18 21:48:50] [INFO] New connection from 127.0.0.1:36474
+[2025-11-18 21:48:50] [INFO] [REQ] NameServer: [127.0.0.1:36474] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:48:50] [INFO] LIST users request
+[2025-11-18 21:48:50] [INFO] LIST generated 1 users
+[2025-11-18 21:49:10] [INFO] New connection from 127.0.0.1:50724
+[2025-11-18 21:49:10] [INFO] [REQ] NameServer: [127.0.0.1:50724] [N/A] CMD=102 PAYLOAD=shravani|
+[2025-11-18 21:49:10] [INFO] Client Registration: USERNAME=shravani
+[2025-11-18 21:49:10] [DEBUG] Saving new user to disk: shravani
+[2025-11-18 21:49:10] [DEBUG] User saved to disk: shravani
+[2025-11-18 21:49:10] [INFO] New user registered and persisted: shravani
+[2025-11-18 21:49:10] [INFO] Client registered: shravani (Total clients: 4)
+[2025-11-18 21:49:13] [INFO] New connection from 127.0.0.1:50728
+[2025-11-18 21:49:13] [INFO] [REQ] NameServer: [127.0.0.1:50728] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:49:13] [INFO] LIST users request
+[2025-11-18 21:49:13] [INFO] LIST generated 2 users
+[2025-11-18 21:49:23] [INFO] Name Server starting on port 9999
+[2025-11-18 21:49:23] [INFO] LRU cache initialized with max_size=100
+[2025-11-18 21:49:23] [INFO] Loading registered users from disk...
+[2025-11-18 21:49:23] [DEBUG] === LOAD USERS START ===
+[2025-11-18 21:49:23] [DEBUG] Loaded user: Saloni
+[2025-11-18 21:49:23] [DEBUG] Loaded user: shravani
+[2025-11-18 21:49:23] [INFO] Loaded 2 registered users from disk
+[2025-11-18 21:49:23] [DEBUG] === LOAD USERS END ===
+[2025-11-18 21:49:23] [INFO] Users loaded successfully (2 users)
+[2025-11-18 21:49:23] [INFO] Loading metadata from disk...
+[2025-11-18 21:49:23] [DEBUG] === LOAD METADATA START ===
+[2025-11-18 21:49:23] [DEBUG] Loading 36 files from metadata
+[2025-11-18 21:49:23] [DEBUG] Created placeholder SS: 127.0.0.1:8001 (not yet registered)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: info_test.txt (index=766)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Created placeholder SS: 127.0.0.1:8000 (not yet registered)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: file (index=805)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: c.txt (index=214)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: e.txt (index=472)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: test27.txt (index=540)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: test25.txt (index=282)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: test24.txt (index=153)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: a.txt (index=980)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: g.txt (index=730)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: j.txt (index=93)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: l.txt (index=351)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: "" (index=713)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: concurrent.txt (index=790)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: test.txt (index=435)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: j.txt.undo (index=833)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: h.txt.undo (index=255)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: mouse.txt (index=988)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: mouse.txt.undo (index=544)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: z.text (index=562)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: test.txt.undo (index=599)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: z.text.undo (index=566)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: nuh_uh.txt (index=186)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: x.txt (index=875)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: S.txt (index=198)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: f.txt (index=601)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: file.txt (index=115)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: file.txt.undo (index=279)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: s.txt (index=230)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: s.txt.undo (index=362)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: G.TXT (index=602)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: G.TXT.undo (index=862)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: temp.txt (index=1001)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: LMAO.txt (index=604)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: LMAO.txt.undo (index=160)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: god.txt (index=525)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [DEBUG] Added file to hash table: god2.txt (index=799)
+[2025-11-18 21:49:23] [DEBUG] Loaded metadata for file: god2.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:49:23] [INFO] Metadata loaded successfully: 36 files
+[2025-11-18 21:49:23] [DEBUG] === LOAD METADATA END ===
+[2025-11-18 21:49:23] [INFO] Metadata loaded successfully (36 files)
+[2025-11-18 21:49:23] [INFO] Name Server listening on port 9999
+[2025-11-18 21:49:25] [INFO] New connection from 127.0.0.1:59526
+[2025-11-18 21:49:25] [INFO] [REQ] NameServer: [127.0.0.1:59526] [N/A] CMD=101 PAYLOAD=127.0.0.1|9999|8000|s.txt.undo,g.txt,god.txt.undo,j.txt.undo,j.txt,file,LMAO.txt,s.txt,file.txt.undo,test.txt.undo,nuh_uh.txt,mouse.txt,file.txt,c.txt,G.TXT.undo,e.txt,test27.txt,f.txt,G.TXT,test25.txt,test.txt,god2.txt.undo,z.text,test24.txt,god2.txt,LMAO.txt.undo,x.txt,mouse.txt.undo,god.txt,a.txt,z.text.undo,temp.txt,concurrent.txt,l.txt|
+[2025-11-18 21:49:25] [INFO] Storage Server Registration: IP=127.0.0.1, NM_PORT=9999, CLIENT_PORT=8000
+[2025-11-18 21:49:25] [INFO] Dead SS reconnecting: 127.0.0.1:9999 (client port: 8000)
+[2025-11-18 21:49:25] [INFO] Updating existing SS entry at index 1
+[2025-11-18 21:49:25] [INFO] Storage Server registered: 127.0.0.1:9999 (client port: 8000) at index 1
+[2025-11-18 21:49:25] [WARN] File already indexed: s.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: g.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [DEBUG] Added file to hash table: god.txt.undo (index=753)
+[2025-11-18 21:49:25] [INFO] File indexed: god.txt.undo on SS 127.0.0.1:8000
+[2025-11-18 21:49:25] [WARN] File already indexed: j.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: j.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: file (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: LMAO.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: s.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: file.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: test.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: nuh_uh.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: mouse.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: file.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: c.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: G.TXT.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: e.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: test27.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: f.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: G.TXT (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: test25.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: test.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [DEBUG] Added file to hash table: god2.txt.undo (index=835)
+[2025-11-18 21:49:25] [INFO] File indexed: god2.txt.undo on SS 127.0.0.1:8000
+[2025-11-18 21:49:25] [WARN] File already indexed: z.text (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: test24.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: god2.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: LMAO.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: x.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: mouse.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: god.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: a.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: z.text.undo (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: temp.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: concurrent.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:25] [WARN] File already indexed: l.txt (skipping duplicate from SS registration)
+[2025-11-18 21:49:29] [INFO] New connection from 127.0.0.1:42576
+[2025-11-18 21:49:29] [INFO] [REQ] NameServer: [127.0.0.1:42576] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:49:29] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:49:29] [DEBUG] User already registered: Saloni
+[2025-11-18 21:49:29] [INFO] Client registered: Saloni (Total clients: 1)
+[2025-11-18 21:49:31] [INFO] New connection from 127.0.0.1:42586
+[2025-11-18 21:49:31] [INFO] [REQ] NameServer: [127.0.0.1:42586] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:49:31] [INFO] LIST users request
+[2025-11-18 21:49:31] [INFO] LIST generated 2 users
+[2025-11-18 21:49:37] [INFO] New connection from 127.0.0.1:42598
+[2025-11-18 21:49:37] [INFO] [REQ] NameServer: [127.0.0.1:42598] [N/A] CMD=102 PAYLOAD=Shravani|
+[2025-11-18 21:49:37] [INFO] Client Registration: USERNAME=Shravani
+[2025-11-18 21:49:37] [DEBUG] Saving new user to disk: Shravani
+[2025-11-18 21:49:37] [DEBUG] User saved to disk: Shravani
+[2025-11-18 21:49:37] [INFO] New user registered and persisted: Shravani
+[2025-11-18 21:49:37] [INFO] Client registered: Shravani (Total clients: 2)
+[2025-11-18 21:49:44] [INFO] New connection from 127.0.0.1:55430
+[2025-11-18 21:49:44] [INFO] [REQ] NameServer: [127.0.0.1:55430] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:49:44] [INFO] LIST users request
+[2025-11-18 21:49:44] [INFO] LIST generated 3 users
+[2025-11-18 21:49:52] [INFO] New connection from 127.0.0.1:54850
+[2025-11-18 21:49:52] [INFO] [REQ] NameServer: [127.0.0.1:54850] [N/A] CMD=102 PAYLOAD=shravani|
+[2025-11-18 21:49:52] [INFO] Client Registration: USERNAME=shravani
+[2025-11-18 21:49:52] [DEBUG] User already registered: shravani
+[2025-11-18 21:49:52] [INFO] Client registered: shravani (Total clients: 3)
+[2025-11-18 21:49:53] [INFO] New connection from 127.0.0.1:54860
+[2025-11-18 21:49:53] [INFO] [REQ] NameServer: [127.0.0.1:54860] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:49:53] [INFO] LIST users request
+[2025-11-18 21:49:53] [INFO] LIST generated 3 users
+[2025-11-18 21:50:00] [INFO] New connection from 127.0.0.1:51504
+[2025-11-18 21:50:00] [INFO] [REQ] NameServer: [127.0.0.1:51504] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:50:00] [INFO] LIST users request
+[2025-11-18 21:50:00] [INFO] LIST generated 3 users
+[2025-11-18 21:50:14] [INFO] New connection from 127.0.0.1:60944
+[2025-11-18 21:50:14] [INFO] [REQ] NameServer: [127.0.0.1:60944] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:50:14] [INFO] LIST users request
+[2025-11-18 21:50:14] [INFO] LIST generated 3 users
+[2025-11-18 21:50:24] [INFO] New connection from 127.0.0.1:52602
+[2025-11-18 21:50:24] [INFO] [REQ] NameServer: [127.0.0.1:52602] [N/A] CMD=102 PAYLOAD=Shravani|
+[2025-11-18 21:50:24] [INFO] Client Registration: USERNAME=Shravani
+[2025-11-18 21:50:24] [DEBUG] User already registered: Shravani
+[2025-11-18 21:50:24] [INFO] Client registered: Shravani (Total clients: 4)
+[2025-11-18 21:50:25] [INFO] New connection from 127.0.0.1:52618
+[2025-11-18 21:50:25] [INFO] [REQ] NameServer: [127.0.0.1:52618] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:50:25] [INFO] LIST users request
+[2025-11-18 21:50:25] [INFO] LIST generated 3 users
+[2025-11-18 21:50:32] [INFO] New connection from 127.0.0.1:54660
+[2025-11-18 21:50:32] [INFO] [REQ] NameServer: [127.0.0.1:54660] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:50:32] [INFO] LIST users request
+[2025-11-18 21:50:32] [INFO] LIST generated 3 users
+[2025-11-18 21:50:38] [INFO] New connection from 127.0.0.1:54670
+[2025-11-18 21:50:38] [INFO] [REQ] NameServer: [127.0.0.1:54670] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:50:38] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:50:38] [DEBUG] User already registered: Saloni
+[2025-11-18 21:50:38] [INFO] Client registered: Saloni (Total clients: 5)
+[2025-11-18 21:50:40] [INFO] New connection from 127.0.0.1:35712
+[2025-11-18 21:50:40] [INFO] [REQ] NameServer: [127.0.0.1:35712] [N/A] CMD=111 PAYLOAD=
+[2025-11-18 21:50:40] [INFO] LIST users request
+[2025-11-18 21:50:40] [INFO] LIST generated 3 users
+[2025-11-18 21:50:48] [INFO] New connection from 127.0.0.1:35714
+[2025-11-18 21:50:48] [INFO] [REQ] NameServer: [127.0.0.1:35714] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:50:48] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:50:48] [DEBUG] User already registered: Saloni
+[2025-11-18 21:50:48] [INFO] Client registered: Saloni (Total clients: 6)
+[2025-11-18 21:50:52] [INFO] New connection from 127.0.0.1:52538
+[2025-11-18 21:50:52] [INFO] [REQ] NameServer: [127.0.0.1:52538] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:50:52] [INFO] INFO request for: god2.txt
+[2025-11-18 21:50:52] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:50:52] [INFO] Queried file size for god2.txt: 11 bytes
+[2025-11-18 21:50:52] [INFO] INFO retrieved for: god2.txt (size: 11 bytes)
+[2025-11-18 21:51:11] [INFO] New connection from 127.0.0.1:44226
+[2025-11-18 21:51:11] [INFO] [REQ] NameServer: [127.0.0.1:44226] [N/A] CMD=112 PAYLOAD=-R|god2.txt|Shravani|Saloni|
+[2025-11-18 21:51:11] [INFO] ADDACCESS request: file=god2.txt, user=Shravani, perm=-R by Saloni
+[2025-11-18 21:51:11] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:51:11] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:51:11] [DEBUG] Writing 38 files to metadata
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:51:11] [INFO] Metadata saved successfully: 38 files
+[2025-11-18 21:51:11] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:51:11] [INFO] Access granted: Shravani now has -R on god2.txt
+[2025-11-18 21:51:28] [INFO] New connection from 127.0.0.1:46444
+[2025-11-18 21:51:28] [INFO] [REQ] NameServer: [127.0.0.1:46444] [N/A] CMD=102 PAYLOAD=Shravani|
+[2025-11-18 21:51:28] [INFO] Client Registration: USERNAME=Shravani
+[2025-11-18 21:51:28] [DEBUG] User already registered: Shravani
+[2025-11-18 21:51:28] [INFO] Client registered: Shravani (Total clients: 7)
+[2025-11-18 21:51:29] [INFO] New connection from 127.0.0.1:40328
+[2025-11-18 21:51:29] [INFO] [REQ] NameServer: [127.0.0.1:40328] [N/A] CMD=103 PAYLOAD=Shravani||
+[2025-11-18 21:51:29] [INFO] VIEW request from user: Shravani (long=0, all=0)
+[2025-11-18 21:51:29] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:51:29] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:51:29] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:51:29] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:51:29] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:51:29] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:51:29] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:51:29] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:51:29] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:51:29] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:51:29] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:51:29] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:51:29] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:51:29] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:51:29] [DEBUG] Queried stats for god.txt: size=45, words=9, chars=45
+[2025-11-18 21:51:29] [DEBUG] Queried stats for god2.txt: size=11, words=3, chars=11
+[2025-11-18 21:51:29] [DEBUG] Queried stats for god.txt.undo: size=19, words=5, chars=19
+[2025-11-18 21:51:29] [DEBUG] Queried stats for god2.txt.undo: size=6, words=2, chars=6
+[2025-11-18 21:51:29] [INFO] VIEW list generated for user: Shravani
+[2025-11-18 21:51:36] [INFO] New connection from 127.0.0.1:40334
+[2025-11-18 21:51:36] [INFO] [REQ] NameServer: [127.0.0.1:40334] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:51:36] [INFO] INFO request for: god2.txt
+[2025-11-18 21:51:36] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:51:36] [INFO] Queried file size for god2.txt: 11 bytes
+[2025-11-18 21:51:36] [INFO] INFO retrieved for: god2.txt (size: 11 bytes)
+[2025-11-18 21:51:43] [INFO] New connection from 127.0.0.1:42854
+[2025-11-18 21:51:43] [INFO] [REQ] NameServer: [127.0.0.1:42854] [N/A] CMD=106 PAYLOAD=god2.txt|Shravani|0|
+[2025-11-18 21:51:43] [INFO] WRITE_LOCK request: filename=god2.txt, user=Shravani, sentence=0
+[2025-11-18 21:51:43] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:51:43] [WARN] WRITE access denied for user Shravani to file god2.txt
+[2025-11-18 21:52:14] [INFO] New connection from 127.0.0.1:55744
+[2025-11-18 21:52:14] [INFO] [REQ] NameServer: [127.0.0.1:55744] [N/A] CMD=112 PAYLOAD=-W|god2.txt|shravani|Saloni|
+[2025-11-18 21:52:14] [INFO] ADDACCESS request: file=god2.txt, user=shravani, perm=-W by Saloni
+[2025-11-18 21:52:14] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:52:14] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:52:14] [DEBUG] Writing 38 files to metadata
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:52:14] [INFO] Metadata saved successfully: 38 files
+[2025-11-18 21:52:14] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:52:14] [INFO] Access granted: shravani now has -W on god2.txt
+[2025-11-18 21:52:21] [INFO] New connection from 127.0.0.1:48364
+[2025-11-18 21:52:21] [INFO] [REQ] NameServer: [127.0.0.1:48364] [N/A] CMD=102 PAYLOAD=shravani|
+[2025-11-18 21:52:21] [INFO] Client Registration: USERNAME=shravani
+[2025-11-18 21:52:21] [DEBUG] User already registered: shravani
+[2025-11-18 21:52:21] [INFO] Client registered: shravani (Total clients: 8)
+[2025-11-18 21:52:23] [INFO] New connection from 127.0.0.1:48374
+[2025-11-18 21:52:23] [INFO] [REQ] NameServer: [127.0.0.1:48374] [N/A] CMD=103 PAYLOAD=shravani||
+[2025-11-18 21:52:23] [INFO] VIEW request from user: shravani (long=0, all=0)
+[2025-11-18 21:52:23] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:52:23] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:52:23] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:52:23] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:52:23] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:52:23] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:52:23] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:52:23] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:52:23] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:52:23] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:52:23] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:52:23] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:52:23] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:52:23] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:52:23] [DEBUG] Queried stats for god.txt: size=45, words=9, chars=45
+[2025-11-18 21:52:23] [DEBUG] Queried stats for god2.txt: size=11, words=3, chars=11
+[2025-11-18 21:52:23] [DEBUG] Queried stats for god.txt.undo: size=19, words=5, chars=19
+[2025-11-18 21:52:23] [DEBUG] Queried stats for god2.txt.undo: size=6, words=2, chars=6
+[2025-11-18 21:52:23] [INFO] VIEW list generated for user: shravani
+[2025-11-18 21:52:27] [INFO] New connection from 127.0.0.1:48386
+[2025-11-18 21:52:27] [INFO] [REQ] NameServer: [127.0.0.1:48386] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:52:27] [INFO] INFO request for: god2.txt
+[2025-11-18 21:52:27] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:52:27] [INFO] Queried file size for god2.txt: 11 bytes
+[2025-11-18 21:52:27] [INFO] INFO retrieved for: god2.txt (size: 11 bytes)
+[2025-11-18 21:52:35] [INFO] New connection from 127.0.0.1:40946
+[2025-11-18 21:52:35] [INFO] [REQ] NameServer: [127.0.0.1:40946] [N/A] CMD=106 PAYLOAD=god2.txt|shravani|0|
+[2025-11-18 21:52:35] [INFO] WRITE_LOCK request: filename=god2.txt, user=shravani, sentence=0
+[2025-11-18 21:52:35] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:52:35] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:52:43] [INFO] New connection from 127.0.0.1:57518
+[2025-11-18 21:52:43] [INFO] [REQ] NameServer: [127.0.0.1:57518] [N/A] CMD=104 PAYLOAD=god2.txt|shravani|
+[2025-11-18 21:52:43] [INFO] READ request: filename=god2.txt, user=shravani
+[2025-11-18 21:52:43] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:52:43] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:53:02] [INFO] New connection from 127.0.0.1:54468
+[2025-11-18 21:53:02] [INFO] [REQ] NameServer: [127.0.0.1:54468] [N/A] CMD=113 PAYLOAD=god2.txt|shravani|Saloni|
+[2025-11-18 21:53:02] [INFO] REMACCESS request: file=god2.txt, user=shravani removed by Saloni
+[2025-11-18 21:53:02] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:53:02] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:53:02] [DEBUG] Writing 38 files to metadata
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:53:02] [INFO] Metadata saved successfully: 38 files
+[2025-11-18 21:53:02] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:53:02] [INFO] Access revoked: shravani no longer has access to god2.txt
+[2025-11-18 21:53:05] [INFO] New connection from 127.0.0.1:54470
+[2025-11-18 21:53:05] [INFO] [REQ] NameServer: [127.0.0.1:54470] [N/A] CMD=103 PAYLOAD=shravani||
+[2025-11-18 21:53:05] [INFO] VIEW request from user: shravani (long=0, all=0)
+[2025-11-18 21:53:05] [DEBUG] Queried stats for file: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for c.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for e.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for test27.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for test25.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for test24.txt: size=61, words=14, chars=61
+[2025-11-18 21:53:05] [DEBUG] Queried stats for a.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for g.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for j.txt: size=8, words=1, chars=8
+[2025-11-18 21:53:05] [DEBUG] Queried stats for l.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for concurrent.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for test.txt: size=80, words=14, chars=80
+[2025-11-18 21:53:05] [DEBUG] Queried stats for j.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for mouse.txt: size=85, words=15, chars=85
+[2025-11-18 21:53:05] [DEBUG] Queried stats for mouse.txt.undo: size=36, words=9, chars=36
+[2025-11-18 21:53:05] [DEBUG] Queried stats for z.text: size=82, words=13, chars=82
+[2025-11-18 21:53:05] [DEBUG] Queried stats for test.txt.undo: size=69, words=11, chars=69
+[2025-11-18 21:53:05] [DEBUG] Queried stats for z.text.undo: size=51, words=8, chars=51
+[2025-11-18 21:53:05] [DEBUG] Queried stats for nuh_uh.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for x.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for f.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for file.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for file.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for s.txt: size=58, words=8, chars=58
+[2025-11-18 21:53:05] [DEBUG] Queried stats for s.txt.undo: size=40, words=6, chars=40
+[2025-11-18 21:53:05] [DEBUG] Queried stats for G.TXT: size=86, words=15, chars=86
+[2025-11-18 21:53:05] [DEBUG] Queried stats for G.TXT.undo: size=37, words=9, chars=37
+[2025-11-18 21:53:05] [DEBUG] Queried stats for temp.txt: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for LMAO.txt: size=3, words=1, chars=3
+[2025-11-18 21:53:05] [DEBUG] Queried stats for LMAO.txt.undo: size=0, words=0, chars=0
+[2025-11-18 21:53:05] [DEBUG] Queried stats for god.txt: size=45, words=9, chars=45
+[2025-11-18 21:53:05] [DEBUG] Queried stats for god2.txt: size=20, words=4, chars=20
+[2025-11-18 21:53:05] [DEBUG] Queried stats for god.txt.undo: size=19, words=5, chars=19
+[2025-11-18 21:53:05] [DEBUG] Queried stats for god2.txt.undo: size=11, words=3, chars=11
+[2025-11-18 21:53:05] [INFO] VIEW list generated for user: shravani
+[2025-11-18 21:53:13] [INFO] New connection from 127.0.0.1:44448
+[2025-11-18 21:53:13] [INFO] [REQ] NameServer: [127.0.0.1:44448] [N/A] CMD=108 PAYLOAD=god2.txt|
+[2025-11-18 21:53:13] [INFO] INFO request for: god2.txt
+[2025-11-18 21:53:13] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:53:13] [INFO] Queried file size for god2.txt: 20 bytes
+[2025-11-18 21:53:13] [INFO] INFO retrieved for: god2.txt (size: 20 bytes)
+[2025-11-18 21:54:10] [INFO] New connection from 127.0.0.1:53300
+[2025-11-18 21:54:10] [INFO] [REQ] NameServer: [127.0.0.1:53300] [N/A] CMD=114 PAYLOAD=LMAO.txt|Saloni|
+[2025-11-18 21:54:10] [INFO] EXEC request: filename=LMAO.txt, user=Saloni
+[2025-11-18 21:54:10] [DEBUG] Found file in hash table: LMAO.txt
+[2025-11-18 21:54:10] [DEBUG] EXEC: Found file, connecting to SS 127.0.0.1:8000
+[2025-11-18 21:54:10] [DEBUG] EXEC: Socket created with timeout
+[2025-11-18 21:54:10] [INFO] Connected to SS for EXEC file download
+[2025-11-18 21:54:10] [DEBUG] EXEC: Sending READ request to SS
+[2025-11-18 21:54:10] [DEBUG] EXEC: READ request sent, waiting for response...
+[2025-11-18 21:54:10] [DEBUG] EXEC: Attempting protocol-based receive...
+[2025-11-18 21:54:11] [DEBUG] EXEC: Received via protocol, payload_len=3
+[2025-11-18 21:54:11] [DEBUG] EXEC: Copied 3 bytes from protocol response
+[2025-11-18 21:54:11] [INFO] Downloaded 3 bytes for EXEC: 'hii'
+[2025-11-18 21:54:11] [DEBUG] EXEC: Temp file created: /tmp/docs_exec_R1t9G0
+[2025-11-18 21:54:11] [INFO] Temp file created and prepared: /tmp/docs_exec_R1t9G0
+[2025-11-18 21:54:11] [DEBUG] EXEC: Executing command with timeout: timeout -s KILL 10 sh /tmp/docs_exec_R1t9G0 2>&1
+[2025-11-18 21:54:11] [DEBUG] EXEC: Script execution started
+[2025-11-18 21:54:11] [DEBUG] EXEC: Script execution completed, exit status: 127
+[2025-11-18 21:54:11] [INFO] Script execution completed, output 41 bytes
+[2025-11-18 21:54:11] [DEBUG] EXEC: Sending response to client
+[2025-11-18 21:54:11] [INFO] EXEC: Response sent successfully
+[2025-11-18 21:54:43] [INFO] New connection from 127.0.0.1:33574
+[2025-11-18 21:54:43] [INFO] [REQ] NameServer: [127.0.0.1:33574] [N/A] CMD=114 PAYLOAD=LMAO2.txt|Saloni|
+[2025-11-18 21:54:43] [INFO] EXEC request: filename=LMAO2.txt, user=Saloni
+[2025-11-18 21:54:43] [DEBUG] File not found in hash table: LMAO2.txt
+[2025-11-18 21:54:43] [WARN] File not found for EXEC: LMAO2.txt
+[2025-11-18 21:55:17] [INFO] New connection from 127.0.0.1:41770
+[2025-11-18 21:55:17] [INFO] [REQ] NameServer: [127.0.0.1:41770] [N/A] CMD=114 PAYLOAD=LMAO2.txt|Saloni|
+[2025-11-18 21:55:17] [INFO] EXEC request: filename=LMAO2.txt, user=Saloni
+[2025-11-18 21:55:17] [DEBUG] File not found in hash table: LMAO2.txt
+[2025-11-18 21:55:17] [WARN] File not found for EXEC: LMAO2.txt
+[2025-11-18 21:55:34] [INFO] New connection from 127.0.0.1:43016
+[2025-11-18 21:55:34] [INFO] [REQ] NameServer: [127.0.0.1:43016] [N/A] CMD=114 PAYLOAD=god3.txt|Saloni|
+[2025-11-18 21:55:34] [INFO] EXEC request: filename=god3.txt, user=Saloni
+[2025-11-18 21:55:34] [DEBUG] File not found in hash table: god3.txt
+[2025-11-18 21:55:34] [WARN] File not found for EXEC: god3.txt
+[2025-11-18 21:57:07] [INFO] New connection from 127.0.0.1:56730
+[2025-11-18 21:57:07] [INFO] [REQ] NameServer: [127.0.0.1:56730] [N/A] CMD=115 PAYLOAD=god2.txt|Saloni|t1|
+[2025-11-18 21:57:07] [INFO] CHECKPOINT request: filename=god2.txt, user=Saloni, tag=t1
+[2025-11-18 21:57:07] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:57:07] [INFO] Checkpoint created: god2.txt tag t1
+[2025-11-18 21:57:22] [INFO] New connection from 127.0.0.1:55396
+[2025-11-18 21:57:22] [INFO] [REQ] NameServer: [127.0.0.1:55396] [N/A] CMD=116 PAYLOAD=god2.txt|Saloni|t1|
+[2025-11-18 21:57:22] [INFO] VIEW_CHECKPOINT request: filename=god2.txt, user=Saloni, tag=t1
+[2025-11-18 21:57:22] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:57:22] [INFO] VIEW_CHECKPOINT: returning SS 127.0.0.1:8000 to client
+[2025-11-18 21:57:34] [INFO] New connection from 127.0.0.1:60754
+[2025-11-18 21:57:34] [INFO] [REQ] NameServer: [127.0.0.1:60754] [N/A] CMD=117 PAYLOAD=god2.txt|Saloni|t1|
+[2025-11-18 21:57:34] [INFO] REVERT request: filename=god2.txt, user=Saloni, tag=t1
+[2025-11-18 21:57:34] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:57:34] [INFO] File reverted: god2.txt to tag t1
+[2025-11-18 21:57:42] [INFO] New connection from 127.0.0.1:57610
+[2025-11-18 21:57:42] [INFO] [REQ] NameServer: [127.0.0.1:57610] [N/A] CMD=104 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:57:42] [INFO] READ request: filename=god2.txt, user=Saloni
+[2025-11-18 21:57:42] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:57:42] [INFO] Sending READ response: god2.txt (SS at 127.0.0.1:8000)
+[2025-11-18 21:57:59] [INFO] New connection from 127.0.0.1:59104
+[2025-11-18 21:57:59] [INFO] [REQ] NameServer: [127.0.0.1:59104] [N/A] CMD=115 PAYLOAD=god2.txt|Saloni|t1|
+[2025-11-18 21:57:59] [INFO] CHECKPOINT request: filename=god2.txt, user=Saloni, tag=t1
+[2025-11-18 21:57:59] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:57:59] [INFO] Checkpoint created: god2.txt tag t1
+[2025-11-18 21:58:07] [INFO] New connection from 127.0.0.1:59110
+[2025-11-18 21:58:07] [INFO] [REQ] NameServer: [127.0.0.1:59110] [N/A] CMD=106 PAYLOAD=god2.txt|Saloni|0|
+[2025-11-18 21:58:07] [INFO] WRITE_LOCK request: filename=god2.txt, user=Saloni, sentence=0
+[2025-11-18 21:58:07] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:58:07] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 21:58:44] [INFO] New connection from 127.0.0.1:38018
+[2025-11-18 21:58:44] [INFO] [REQ] NameServer: [127.0.0.1:38018] [N/A] CMD=115 PAYLOAD=god2.txt|Saloni|t2|
+[2025-11-18 21:58:44] [INFO] CHECKPOINT request: filename=god2.txt, user=Saloni, tag=t2
+[2025-11-18 21:58:44] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:58:44] [INFO] Checkpoint created: god2.txt tag t2
+[2025-11-18 21:58:55] [INFO] New connection from 127.0.0.1:46114
+[2025-11-18 21:58:55] [INFO] [REQ] NameServer: [127.0.0.1:46114] [N/A] CMD=118 PAYLOAD=god2.txt|Saloni|
+[2025-11-18 21:58:55] [INFO] LIST_CHECKPOINTS request: filename=god2.txt, user=Saloni
+[2025-11-18 21:58:55] [DEBUG] Found file in hash table: god2.txt
+[2025-11-18 21:58:55] [INFO] LIST_CHECKPOINTS: returning SS 127.0.0.1:8000 to client
+[2025-11-18 21:59:14] [INFO] Name Server starting on port 9999
+[2025-11-18 21:59:14] [INFO] LRU cache initialized with max_size=100
+[2025-11-18 21:59:14] [INFO] Loading registered users from disk...
+[2025-11-18 21:59:14] [DEBUG] === LOAD USERS START ===
+[2025-11-18 21:59:14] [DEBUG] Loaded user: Saloni
+[2025-11-18 21:59:14] [DEBUG] Loaded user: shravani
+[2025-11-18 21:59:14] [DEBUG] Loaded user: Shravani
+[2025-11-18 21:59:14] [INFO] Loaded 3 registered users from disk
+[2025-11-18 21:59:14] [DEBUG] === LOAD USERS END ===
+[2025-11-18 21:59:14] [INFO] Users loaded successfully (3 users)
+[2025-11-18 21:59:14] [INFO] Loading metadata from disk...
+[2025-11-18 21:59:14] [DEBUG] === LOAD METADATA START ===
+[2025-11-18 21:59:14] [DEBUG] Loading 38 files from metadata
+[2025-11-18 21:59:14] [DEBUG] Created placeholder SS: 127.0.0.1:8001 (not yet registered)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: info_test.txt (index=766)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Created placeholder SS: 127.0.0.1:8000 (not yet registered)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: file (index=805)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: c.txt (index=214)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: e.txt (index=472)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: test27.txt (index=540)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: test25.txt (index=282)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: test24.txt (index=153)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: a.txt (index=980)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: g.txt (index=730)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: j.txt (index=93)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: l.txt (index=351)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: "" (index=713)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: concurrent.txt (index=790)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: test.txt (index=435)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: j.txt.undo (index=833)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: h.txt.undo (index=255)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: mouse.txt (index=988)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: mouse.txt.undo (index=544)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: z.text (index=562)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: test.txt.undo (index=599)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: z.text.undo (index=566)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: nuh_uh.txt (index=186)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: x.txt (index=875)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: S.txt (index=198)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: f.txt (index=601)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: file.txt (index=115)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: file.txt.undo (index=279)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: s.txt (index=230)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: s.txt.undo (index=362)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: G.TXT (index=602)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: G.TXT.undo (index=862)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: temp.txt (index=1001)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: LMAO.txt (index=604)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: LMAO.txt.undo (index=160)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: god.txt (index=525)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: god2.txt (index=799)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: god.txt.undo (index=753)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [DEBUG] Added file to hash table: god2.txt.undo (index=835)
+[2025-11-18 21:59:14] [DEBUG] Loaded metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:14] [INFO] Metadata loaded successfully: 38 files
+[2025-11-18 21:59:14] [DEBUG] === LOAD METADATA END ===
+[2025-11-18 21:59:14] [INFO] Metadata loaded successfully (38 files)
+[2025-11-18 21:59:14] [INFO] Name Server listening on port 9999
+[2025-11-18 21:59:16] [INFO] New connection from 127.0.0.1:38068
+[2025-11-18 21:59:16] [INFO] [REQ] NameServer: [127.0.0.1:38068] [N/A] CMD=101 PAYLOAD=127.0.0.1|9999|8000|s.txt.undo,g.txt,god.txt.undo,j.txt.undo,j.txt,file,LMAO.txt,s.txt,file.txt.undo,test.txt.undo,nuh_uh.txt,mouse.txt,file.txt,c.txt,G.TXT.undo,e.txt,test27.txt,f.txt,G.TXT,test25.txt,test.txt,god2.txt.undo,z.text,test24.txt,god2.txt,LMAO.txt.undo,x.txt,mouse.txt.undo,god.txt,a.txt,z.text.undo,temp.txt,concurrent.txt,l.txt|
+[2025-11-18 21:59:16] [INFO] Storage Server Registration: IP=127.0.0.1, NM_PORT=9999, CLIENT_PORT=8000
+[2025-11-18 21:59:16] [INFO] Dead SS reconnecting: 127.0.0.1:9999 (client port: 8000)
+[2025-11-18 21:59:16] [INFO] Updating existing SS entry at index 1
+[2025-11-18 21:59:16] [INFO] Storage Server registered: 127.0.0.1:9999 (client port: 8000) at index 1
+[2025-11-18 21:59:16] [WARN] File already indexed: s.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: g.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: god.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: j.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: j.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: file (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: LMAO.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: s.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: file.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: test.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: nuh_uh.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: mouse.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: file.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: c.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: G.TXT.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: e.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: test27.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: f.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: G.TXT (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: test25.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: test.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: god2.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: z.text (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: test24.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: god2.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: LMAO.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: x.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: mouse.txt.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: god.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: a.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: z.text.undo (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: temp.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: concurrent.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:16] [WARN] File already indexed: l.txt (skipping duplicate from SS registration)
+[2025-11-18 21:59:23] [INFO] New connection from 127.0.0.1:44162
+[2025-11-18 21:59:23] [INFO] [REQ] NameServer: [127.0.0.1:44162] [N/A] CMD=102 PAYLOAD=Saloni|
+[2025-11-18 21:59:23] [INFO] Client Registration: USERNAME=Saloni
+[2025-11-18 21:59:23] [DEBUG] User already registered: Saloni
+[2025-11-18 21:59:23] [INFO] Client registered: Saloni (Total clients: 1)
+[2025-11-18 21:59:31] [INFO] New connection from 127.0.0.1:46342
+[2025-11-18 21:59:31] [INFO] [REQ] NameServer: [127.0.0.1:46342] [N/A] CMD=105 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 21:59:31] [INFO] CREATE request: filename=god4.txt, user=Saloni
+[2025-11-18 21:59:31] [DEBUG] File not found in hash table: god4.txt
+[2025-11-18 21:59:31] [DEBUG] Added file to hash table: god4.txt (index=33)
+[2025-11-18 21:59:31] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:59:31] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:59:31] [INFO] Created file god4.txt on SS replica 1 (index=1): 127.0.0.1:8000
+[2025-11-18 21:59:31] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 21:59:31] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 21:59:31] [INFO] File god4.txt created successfully on 1 replicas
+[2025-11-18 21:59:31] [INFO] Queried file size for god4.txt: 0 bytes
+[2025-11-18 21:59:31] [INFO] File indexed: god4.txt owner=Saloni replicas=1 size=0 bytes
+[2025-11-18 21:59:31] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 21:59:31] [DEBUG] Writing 39 files to metadata
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 21:59:31] [DEBUG] Saved metadata for file: god4.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 21:59:31] [INFO] Metadata saved successfully: 39 files
+[2025-11-18 21:59:31] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 21:59:38] [INFO] New connection from 127.0.0.1:46344
+[2025-11-18 21:59:38] [INFO] [REQ] NameServer: [127.0.0.1:46344] [N/A] CMD=106 PAYLOAD=god4.txt|Saloni|0|
+[2025-11-18 21:59:38] [INFO] WRITE_LOCK request: filename=god4.txt, user=Saloni, sentence=0
+[2025-11-18 21:59:38] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 21:59:38] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 22:00:54] [INFO] New connection from 127.0.0.1:54650
+[2025-11-18 22:00:54] [INFO] [REQ] NameServer: [127.0.0.1:54650] [N/A] CMD=114 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:00:54] [INFO] EXEC request: filename=god4.txt, user=Saloni
+[2025-11-18 22:00:54] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:00:54] [DEBUG] EXEC: Found file, connecting to SS 127.0.0.1:8000
+[2025-11-18 22:00:54] [DEBUG] EXEC: Socket created with timeout
+[2025-11-18 22:00:54] [INFO] Connected to SS for EXEC file download
+[2025-11-18 22:00:54] [DEBUG] EXEC: Sending READ request to SS
+[2025-11-18 22:00:54] [DEBUG] EXEC: READ request sent, waiting for response...
+[2025-11-18 22:00:54] [DEBUG] EXEC: Attempting protocol-based receive...
+[2025-11-18 22:00:54] [DEBUG] EXEC: Received via protocol, payload_len=23
+[2025-11-18 22:00:54] [DEBUG] EXEC: Copied 23 bytes from protocol response
+[2025-11-18 22:00:54] [INFO] Downloaded 23 bytes for EXEC: 'echo ls; "Hello world";'
+[2025-11-18 22:00:54] [DEBUG] EXEC: Temp file created: /tmp/docs_exec_7Nl4zp
+[2025-11-18 22:00:54] [INFO] Temp file created and prepared: /tmp/docs_exec_7Nl4zp
+[2025-11-18 22:00:54] [DEBUG] EXEC: Executing command with timeout: timeout -s KILL 10 sh /tmp/docs_exec_7Nl4zp 2>&1
+[2025-11-18 22:00:54] [DEBUG] EXEC: Script execution started
+[2025-11-18 22:00:54] [DEBUG] EXEC: Script execution completed, exit status: 127
+[2025-11-18 22:00:54] [INFO] Script execution completed, output 52 bytes
+[2025-11-18 22:00:54] [DEBUG] EXEC: Sending response to client
+[2025-11-18 22:00:54] [INFO] EXEC: Response sent successfully
+[2025-11-18 22:01:11] [INFO] New connection from 127.0.0.1:33722
+[2025-11-18 22:01:11] [INFO] [REQ] NameServer: [127.0.0.1:33722] [N/A] CMD=104 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:01:11] [INFO] READ request: filename=god4.txt, user=Saloni
+[2025-11-18 22:01:11] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:01:11] [INFO] Sending READ response: god4.txt (SS at 127.0.0.1:8000)
+[2025-11-18 22:01:37] [INFO] New connection from 127.0.0.1:44316
+[2025-11-18 22:01:37] [INFO] [REQ] NameServer: [127.0.0.1:44316] [N/A] CMD=109 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:01:37] [INFO] DELETE request: filename=god4.txt, user=Saloni
+[2025-11-18 22:01:37] [INFO] File deleted from replica 0 (127.0.0.1:8000)
+[2025-11-18 22:01:37] [DEBUG] File not found in hash table for removal: god4.txt
+[2025-11-18 22:01:37] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 22:01:37] [DEBUG] Writing 38 files to metadata
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:37] [INFO] Metadata saved successfully: 38 files
+[2025-11-18 22:01:37] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 22:01:37] [INFO] File deleted: god4.txt
+[2025-11-18 22:01:40] [INFO] New connection from 127.0.0.1:39346
+[2025-11-18 22:01:40] [INFO] [REQ] NameServer: [127.0.0.1:39346] [N/A] CMD=105 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:01:40] [INFO] CREATE request: filename=god4.txt, user=Saloni
+[2025-11-18 22:01:40] [DEBUG] File not found in hash table: god4.txt
+[2025-11-18 22:01:40] [DEBUG] Added file to hash table: god4.txt (index=33)
+[2025-11-18 22:01:40] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 22:01:40] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 22:01:40] [INFO] Created file god4.txt on SS replica 1 (index=1): 127.0.0.1:8000
+[2025-11-18 22:01:40] [WARN] Skipping dead SS at index 0: 127.0.0.1:8001
+[2025-11-18 22:01:40] [INFO] Selected available SS index=1: 127.0.0.1:8000
+[2025-11-18 22:01:40] [INFO] File god4.txt created successfully on 1 replicas
+[2025-11-18 22:01:40] [INFO] Queried file size for god4.txt: 0 bytes
+[2025-11-18 22:01:40] [INFO] File indexed: god4.txt owner=Saloni replicas=1 size=0 bytes
+[2025-11-18 22:01:40] [DEBUG] === SAVE METADATA START ===
+[2025-11-18 22:01:40] [DEBUG] Writing 39 files to metadata
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: info_test.txt (owner=infouser, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: file (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: c.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: e.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: test27.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: test25.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: test24.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: a.txt (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: g.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: j.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: l.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: "" (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: concurrent.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: test.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: j.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: h.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: mouse.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: mouse.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: z.text (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: test.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: z.text.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: nuh_uh.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: x.txt (owner=SALONI, acl=2, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: S.txt (owner=Alice, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: f.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: file.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: file.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: s.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: s.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: G.TXT (owner=Alice, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: G.TXT.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: temp.txt (owner=Saloni, acl=2, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: LMAO.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: LMAO.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: god.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: god2.txt (owner=Saloni, acl=1, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: god.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: god2.txt.undo (owner=system, acl=0, replicas=1)
+[2025-11-18 22:01:40] [DEBUG] Saved metadata for file: god4.txt (owner=Saloni, acl=0, replicas=1)
+[2025-11-18 22:01:40] [INFO] Metadata saved successfully: 39 files
+[2025-11-18 22:01:40] [DEBUG] === SAVE METADATA END ===
+[2025-11-18 22:01:46] [INFO] New connection from 127.0.0.1:39362
+[2025-11-18 22:01:46] [INFO] [REQ] NameServer: [127.0.0.1:39362] [N/A] CMD=106 PAYLOAD=god4.txt|Saloni|0|
+[2025-11-18 22:01:46] [INFO] WRITE_LOCK request: filename=god4.txt, user=Saloni, sentence=0
+[2025-11-18 22:01:46] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:01:46] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 22:02:13] [INFO] New connection from 127.0.0.1:51846
+[2025-11-18 22:02:13] [INFO] [REQ] NameServer: [127.0.0.1:51846] [N/A] CMD=106 PAYLOAD=god4.txt|Saloni|1|
+[2025-11-18 22:02:13] [INFO] WRITE_LOCK request: filename=god4.txt, user=Saloni, sentence=1
+[2025-11-18 22:02:13] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:02:13] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 22:02:39] [INFO] New connection from 127.0.0.1:44314
+[2025-11-18 22:02:39] [INFO] [REQ] NameServer: [127.0.0.1:44314] [N/A] CMD=106 PAYLOAD=god4.txt|Saloni|0|
+[2025-11-18 22:02:39] [INFO] WRITE_LOCK request: filename=god4.txt, user=Saloni, sentence=0
+[2025-11-18 22:02:39] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:02:39] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 22:02:49] [INFO] New connection from 127.0.0.1:34192
+[2025-11-18 22:02:49] [INFO] [REQ] NameServer: [127.0.0.1:34192] [N/A] CMD=104 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:02:49] [INFO] READ request: filename=god4.txt, user=Saloni
+[2025-11-18 22:02:49] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:02:49] [INFO] Sending READ response: god4.txt (SS at 127.0.0.1:8000)
+[2025-11-18 22:03:19] [INFO] New connection from 127.0.0.1:55766
+[2025-11-18 22:03:19] [INFO] [REQ] NameServer: [127.0.0.1:55766] [N/A] CMD=107 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:03:19] [INFO] UNDO request: filename=god4.txt, user=Saloni
+[2025-11-18 22:03:19] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:03:19] [INFO] UNDO: returning SS 127.0.0.1:8000 to client
+[2025-11-18 22:03:23] [INFO] New connection from 127.0.0.1:55780
+[2025-11-18 22:03:23] [INFO] [REQ] NameServer: [127.0.0.1:55780] [N/A] CMD=104 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:03:23] [INFO] READ request: filename=god4.txt, user=Saloni
+[2025-11-18 22:03:23] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:03:23] [INFO] Sending READ response: god4.txt (SS at 127.0.0.1:8000)
+[2025-11-18 22:03:48] [INFO] New connection from 127.0.0.1:44172
+[2025-11-18 22:03:48] [INFO] [REQ] NameServer: [127.0.0.1:44172] [N/A] CMD=106 PAYLOAD=god4.txt|Saloni|0|
+[2025-11-18 22:03:48] [INFO] WRITE_LOCK request: filename=god4.txt, user=Saloni, sentence=0
+[2025-11-18 22:03:48] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:03:48] [INFO] WRITE_LOCK granted: returning SS 127.0.0.1:8000
+[2025-11-18 22:04:00] [INFO] New connection from 127.0.0.1:57244
+[2025-11-18 22:04:00] [INFO] [REQ] NameServer: [127.0.0.1:57244] [N/A] CMD=104 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:04:00] [INFO] READ request: filename=god4.txt, user=Saloni
+[2025-11-18 22:04:00] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:04:00] [INFO] Sending READ response: god4.txt (SS at 127.0.0.1:8000)
+[2025-11-18 22:04:06] [INFO] New connection from 127.0.0.1:57246
+[2025-11-18 22:04:06] [INFO] [REQ] NameServer: [127.0.0.1:57246] [N/A] CMD=114 PAYLOAD=god4.txt|Saloni|
+[2025-11-18 22:04:06] [INFO] EXEC request: filename=god4.txt, user=Saloni
+[2025-11-18 22:04:06] [DEBUG] Found file in hash table: god4.txt
+[2025-11-18 22:04:06] [DEBUG] EXEC: Found file, connecting to SS 127.0.0.1:8000
+[2025-11-18 22:04:06] [DEBUG] EXEC: Socket created with timeout
+[2025-11-18 22:04:06] [INFO] Connected to SS for EXEC file download
+[2025-11-18 22:04:06] [DEBUG] EXEC: Sending READ request to SS
+[2025-11-18 22:04:06] [DEBUG] EXEC: READ request sent, waiting for response...
+[2025-11-18 22:04:06] [DEBUG] EXEC: Attempting protocol-based receive...
+[2025-11-18 22:04:06] [DEBUG] EXEC: Received via protocol, payload_len=23
+[2025-11-18 22:04:06] [DEBUG] EXEC: Copied 23 bytes from protocol response
+[2025-11-18 22:04:06] [INFO] Downloaded 23 bytes for EXEC: 'echo "Hello world"; ls;'
+[2025-11-18 22:04:06] [DEBUG] EXEC: Temp file created: /tmp/docs_exec_hVRbFX
+[2025-11-18 22:04:06] [INFO] Temp file created and prepared: /tmp/docs_exec_hVRbFX
+[2025-11-18 22:04:06] [DEBUG] EXEC: Executing command with timeout: timeout -s KILL 10 sh /tmp/docs_exec_hVRbFX 2>&1
+[2025-11-18 22:04:06] [DEBUG] EXEC: Script execution started
+[2025-11-18 22:04:06] [DEBUG] EXEC: Script execution completed, exit status: 0
+[2025-11-18 22:04:06] [INFO] Script execution completed, output 986 bytes
+[2025-11-18 22:04:06] [DEBUG] EXEC: Sending response to client
+[2025-11-18 22:04:06] [INFO] EXEC: Response sent successfully

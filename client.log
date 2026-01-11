@@ -1,0 +1,919 @@
+[2025-11-18 21:27:10] [INFO] Client starting
+[2025-11-18 21:27:10] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:27:15] [INFO] Username validated: Saloni
+[2025-11-18 21:27:15] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:27:15] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:27:15] [INFO] Connected to Name Server
+[2025-11-18 21:27:15] [INFO] Successfully registered with Name Server
+[2025-11-18 21:27:17] [INFO] VIEW command: option=
+[2025-11-18 21:27:43] [INFO] VIEW command: option=-DKFNSKJDNFDS
+[2025-11-18 21:27:51] [INFO] VIEW command: option=-a
+[2025-11-18 21:27:54] [INFO] VIEW command: option=-l
+[2025-11-18 21:28:08] [INFO] VIEW command: option=-al
+[2025-11-18 21:29:02] [INFO] CREATE command: monkey.txt
+[2025-11-18 21:29:02] [INFO] File created: monkey.txt
+[2025-11-18 21:29:09] [INFO] READ command: monkey.txt
+[2025-11-18 21:29:09] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:29:09] [INFO] Connected to Storage Server
+[2025-11-18 21:29:09] [INFO] READ completed: monkey.txt
+[2025-11-18 21:29:33] [INFO] VIEW command: option=
+[2025-11-18 21:29:40] [INFO] VIEW command: option=-l
+[2025-11-18 21:29:53] [INFO] WRITE command: monkey.txt, sentence 0
+[2025-11-18 21:29:53] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:29:53] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:29:53] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:29:53] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|0|'
+[2025-11-18 21:29:53] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:29:53] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:29:53] [DEBUG] Waiting for response from NM
+[2025-11-18 21:29:53] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:29:53] [DEBUG] NM approved write lock request
+[2025-11-18 21:29:53] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:29:53] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:29:53] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:29:53] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:29:53] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:29:53] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|0|'
+[2025-11-18 21:29:53] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:29:53] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:29:53] [DEBUG] Waiting for response from SS
+[2025-11-18 21:29:53] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:29:53] [DEBUG] SS approved write lock
+[2025-11-18 21:29:53] [DEBUG] Extracted session token: '1763481593_1804289383'
+[2025-11-18 21:29:53] [INFO] Write lock acquired, session token: 1763481593_1804289383
+[2025-11-18 21:29:53] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:30:03] [DEBUG] User input: '1 i am just a mouse.'
+[2025-11-18 21:30:03] [INFO] Queued write op: index=1 text='i am just a mouse.'
+[2025-11-18 21:30:03] [DEBUG] Total queued operations: 1
+[2025-11-18 21:30:04] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:30:04] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:30:04] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:30:04] [DEBUG] Built ETIRW base payload: 'monkey.txt|0|1763481593_1804289383|'
+[2025-11-18 21:30:04] [DEBUG] Added edit op 0: word_index=1, text='i am just a mouse.'
+[2025-11-18 21:30:04] [DEBUG] Final ETIRW payload length: 56
+[2025-11-18 21:30:04] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:30:04] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:30:04] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:30:04] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|18'
+[2025-11-18 21:30:04] [INFO] Write operation completed successfully
+[2025-11-18 21:30:04] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:30:12] [INFO] READ command: monkey.txt
+[2025-11-18 21:30:12] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:30:12] [INFO] Connected to Storage Server
+[2025-11-18 21:30:12] [INFO] READ completed: monkey.txt
+[2025-11-18 21:30:46] [INFO] WRITE command: monkey.txt, sentence 1
+[2025-11-18 21:30:46] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:30:46] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:30:46] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:30:46] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:30:46] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:30:46] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:30:46] [DEBUG] Waiting for response from NM
+[2025-11-18 21:30:46] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:30:46] [DEBUG] NM approved write lock request
+[2025-11-18 21:30:46] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:30:46] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:30:46] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:30:46] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:30:46] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:30:46] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:30:46] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:30:46] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:30:46] [DEBUG] Waiting for response from SS
+[2025-11-18 21:30:46] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 21:30:46] [DEBUG] SS approved write lock
+[2025-11-18 21:30:46] [DEBUG] Extracted session token: '1763481646_846930886'
+[2025-11-18 21:30:46] [INFO] Write lock acquired, session token: 1763481646_846930886
+[2025-11-18 21:30:46] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:30:57] [DEBUG] User input: '1 I dont like PNS'
+[2025-11-18 21:30:57] [INFO] Queued write op: index=1 text='I dont like PNS'
+[2025-11-18 21:30:57] [DEBUG] Total queued operations: 1
+[2025-11-18 21:31:00] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:31:00] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:31:00] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:31:00] [DEBUG] Built ETIRW base payload: 'monkey.txt|1|1763481646_846930886|'
+[2025-11-18 21:31:00] [DEBUG] Added edit op 0: word_index=1, text='I dont like PNS'
+[2025-11-18 21:31:00] [DEBUG] Final ETIRW payload length: 52
+[2025-11-18 21:31:00] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:31:00] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:31:00] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:31:00] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|34'
+[2025-11-18 21:31:00] [INFO] Write operation completed successfully
+[2025-11-18 21:31:00] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:31:05] [INFO] READ command: monkey.txt
+[2025-11-18 21:31:05] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:31:05] [INFO] Connected to Storage Server
+[2025-11-18 21:31:05] [INFO] READ completed: monkey.txt
+[2025-11-18 21:31:25] [INFO] WRITE command: monkey.txt, sentence 2
+[2025-11-18 21:31:25] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:31:25] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:31:25] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:31:25] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|2|'
+[2025-11-18 21:31:25] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:31:25] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:31:25] [DEBUG] Waiting for response from NM
+[2025-11-18 21:31:25] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:31:25] [DEBUG] NM approved write lock request
+[2025-11-18 21:31:25] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:31:25] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:31:25] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:31:25] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:31:25] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:31:25] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|2|'
+[2025-11-18 21:31:25] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:31:25] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:31:25] [DEBUG] Waiting for response from SS
+[2025-11-18 21:31:25] [DEBUG] Received response from SS: code=415, payload_len=40
+[2025-11-18 21:31:25] [ERROR] SS rejected write lock: ERROR: Previous sentence not terminated.
+[2025-11-18 21:31:39] [INFO] WRITE command: monkey.txt, sentence 1
+[2025-11-18 21:31:39] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:31:39] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:31:39] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:31:39] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:31:39] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:31:39] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:31:39] [DEBUG] Waiting for response from NM
+[2025-11-18 21:31:39] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:31:39] [DEBUG] NM approved write lock request
+[2025-11-18 21:31:39] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:31:39] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:31:39] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:31:39] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:31:39] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:31:39] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:31:39] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:31:39] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:31:39] [DEBUG] Waiting for response from SS
+[2025-11-18 21:31:39] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:31:39] [DEBUG] SS approved write lock
+[2025-11-18 21:31:39] [DEBUG] Extracted session token: '1763481699_1681692777'
+[2025-11-18 21:31:39] [INFO] Write lock acquired, session token: 1763481699_1681692777
+[2025-11-18 21:31:39] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:31:47] [DEBUG] User input: '3 T_T'
+[2025-11-18 21:31:47] [INFO] Queued write op: index=3 text='T_T'
+[2025-11-18 21:31:47] [DEBUG] Total queued operations: 1
+[2025-11-18 21:31:50] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:31:50] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:31:50] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:31:50] [DEBUG] Built ETIRW base payload: 'monkey.txt|1|1763481699_1681692777|'
+[2025-11-18 21:31:50] [DEBUG] Added edit op 0: word_index=3, text='T_T'
+[2025-11-18 21:31:50] [DEBUG] Final ETIRW payload length: 41
+[2025-11-18 21:31:50] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:31:50] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:31:50] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:31:50] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|38'
+[2025-11-18 21:31:50] [INFO] Write operation completed successfully
+[2025-11-18 21:31:50] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:31:56] [INFO] READ command: monkey.txt
+[2025-11-18 21:31:56] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:31:56] [INFO] Connected to Storage Server
+[2025-11-18 21:31:56] [INFO] READ completed: monkey.txt
+[2025-11-18 21:32:10] [INFO] WRITE command: monkey.txt, sentence 0
+[2025-11-18 21:32:10] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:32:10] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:32:10] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:32:10] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|0|'
+[2025-11-18 21:32:10] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:32:10] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:32:10] [DEBUG] Waiting for response from NM
+[2025-11-18 21:32:10] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:32:10] [DEBUG] NM approved write lock request
+[2025-11-18 21:32:10] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:32:10] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:32:10] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:32:10] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:32:10] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:32:10] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|0|'
+[2025-11-18 21:32:10] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:32:10] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:32:10] [DEBUG] Waiting for response from SS
+[2025-11-18 21:32:10] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:32:10] [DEBUG] SS approved write lock
+[2025-11-18 21:32:10] [DEBUG] Extracted session token: '1763481730_1714636915'
+[2025-11-18 21:32:10] [INFO] Write lock acquired, session token: 1763481730_1714636915
+[2025-11-18 21:32:10] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:32:32] [DEBUG] User input: '3 deeply mistaken hollow lil gi-fwen'
+[2025-11-18 21:32:32] [INFO] Queued write op: index=3 text='deeply mistaken hollow lil gi-fwen'
+[2025-11-18 21:32:32] [DEBUG] Total queued operations: 1
+[2025-11-18 21:32:48] [DEBUG] User input: '6 pocket-sized'
+[2025-11-18 21:32:48] [INFO] Queued write op: index=6 text='pocket-sized'
+[2025-11-18 21:32:48] [DEBUG] Total queued operations: 2
+[2025-11-18 21:32:50] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:32:50] [INFO] ETIRW received. Sending 2 edits to SS.
+[2025-11-18 21:32:50] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:32:50] [DEBUG] Built ETIRW base payload: 'monkey.txt|0|1763481730_1714636915|'
+[2025-11-18 21:32:50] [DEBUG] Added edit op 0: word_index=3, text='deeply mistaken hollow lil gi-fwen'
+[2025-11-18 21:32:50] [DEBUG] Added edit op 1: word_index=6, text='pocket-sized'
+[2025-11-18 21:32:50] [DEBUG] Final ETIRW payload length: 87
+[2025-11-18 21:32:50] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:32:50] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:32:50] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:32:50] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|86'
+[2025-11-18 21:32:50] [INFO] Write operation completed successfully
+[2025-11-18 21:32:50] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:32:54] [INFO] READ command: monkey.txt
+[2025-11-18 21:32:54] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:32:54] [INFO] Connected to Storage Server
+[2025-11-18 21:32:54] [INFO] READ completed: monkey.txt
+[2025-11-18 21:41:12] [INFO] CREATE command: god.txt
+[2025-11-18 21:41:12] [INFO] File created: god.txt
+[2025-11-18 21:41:20] [INFO] WRITE command: god.txt, sentence 0
+[2025-11-18 21:41:20] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:41:20] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:41:20] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:41:20] [DEBUG] Built WRITE_LOCK payload: 'god.txt|Saloni|0|'
+[2025-11-18 21:41:20] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:41:20] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:41:20] [DEBUG] Waiting for response from NM
+[2025-11-18 21:41:20] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:41:20] [DEBUG] NM approved write lock request
+[2025-11-18 21:41:20] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:41:20] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:41:20] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:41:20] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:41:20] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:41:20] [DEBUG] Built SS_WRITE_LOCK payload: 'god.txt|Saloni|0|'
+[2025-11-18 21:41:20] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:41:20] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:41:20] [DEBUG] Waiting for response from SS
+[2025-11-18 21:41:20] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:41:20] [DEBUG] SS approved write lock
+[2025-11-18 21:41:20] [DEBUG] Extracted session token: '1763482280_1957747793'
+[2025-11-18 21:41:20] [INFO] Write lock acquired, session token: 1763482280_1957747793
+[2025-11-18 21:41:20] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:41:26] [DEBUG] User input: 'Bhagwaan hain aap!'
+[2025-11-18 21:41:26] [DEBUG] Invalid input format
+[2025-11-18 21:41:38] [DEBUG] User input: 'WRITE god.txt 0'
+[2025-11-18 21:41:38] [DEBUG] Invalid input format
+[2025-11-18 21:41:44] [DEBUG] User input: '1 BHagwaan h aap!'
+[2025-11-18 21:41:44] [INFO] Queued write op: index=1 text='BHagwaan h aap!'
+[2025-11-18 21:41:44] [DEBUG] Total queued operations: 1
+[2025-11-18 21:41:51] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:41:51] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:41:51] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:41:51] [DEBUG] Built ETIRW base payload: 'god.txt|0|1763482280_1957747793|'
+[2025-11-18 21:41:51] [DEBUG] Added edit op 0: word_index=1, text='BHagwaan h aap!'
+[2025-11-18 21:41:51] [DEBUG] Final ETIRW payload length: 50
+[2025-11-18 21:41:51] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:41:51] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:41:51] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:41:51] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|15'
+[2025-11-18 21:41:51] [INFO] Write operation completed successfully
+[2025-11-18 21:41:51] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:41:58] [INFO] READ command: god.txt
+[2025-11-18 21:41:58] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:41:58] [INFO] Connected to Storage Server
+[2025-11-18 21:41:58] [INFO] READ completed: god.txt
+[2025-11-18 21:42:12] [INFO] WRITE command: god.txt, sentence 0
+[2025-11-18 21:42:12] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:42:12] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:42:12] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:42:12] [DEBUG] Built WRITE_LOCK payload: 'god.txt|Saloni|0|'
+[2025-11-18 21:42:12] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:42:12] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:42:12] [DEBUG] Waiting for response from NM
+[2025-11-18 21:42:12] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:42:12] [DEBUG] NM approved write lock request
+[2025-11-18 21:42:12] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:42:12] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:42:12] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:42:12] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:42:12] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:42:12] [DEBUG] Built SS_WRITE_LOCK payload: 'god.txt|Saloni|0|'
+[2025-11-18 21:42:12] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:42:12] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:42:12] [DEBUG] Waiting for response from SS
+[2025-11-18 21:42:12] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 21:42:12] [DEBUG] SS approved write lock
+[2025-11-18 21:42:12] [DEBUG] Extracted session token: '1763482332_424238335'
+[2025-11-18 21:42:12] [INFO] Write lock acquired, session token: 1763482332_424238335
+[2025-11-18 21:42:12] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:42:25] [DEBUG] User input: '1 0'
+[2025-11-18 21:42:25] [INFO] Queued write op: index=1 text='0'
+[2025-11-18 21:42:25] [DEBUG] Total queued operations: 1
+[2025-11-18 21:42:27] [DEBUG] User input: '2 1'
+[2025-11-18 21:42:27] [INFO] Queued write op: index=2 text='1'
+[2025-11-18 21:42:27] [DEBUG] Total queued operations: 2
+[2025-11-18 21:42:28] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:42:28] [INFO] ETIRW received. Sending 2 edits to SS.
+[2025-11-18 21:42:28] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:42:28] [DEBUG] Built ETIRW base payload: 'god.txt|0|1763482332_424238335|'
+[2025-11-18 21:42:28] [DEBUG] Added edit op 0: word_index=1, text='0'
+[2025-11-18 21:42:28] [DEBUG] Added edit op 1: word_index=2, text='1'
+[2025-11-18 21:42:28] [DEBUG] Final ETIRW payload length: 39
+[2025-11-18 21:42:28] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:42:28] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:42:28] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:42:28] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|19'
+[2025-11-18 21:42:28] [INFO] Write operation completed successfully
+[2025-11-18 21:42:28] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:42:34] [INFO] READ command: god.txt
+[2025-11-18 21:42:34] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:42:34] [INFO] Connected to Storage Server
+[2025-11-18 21:42:34] [INFO] READ completed: god.txt
+[2025-11-18 21:43:45] [INFO] WRITE command: monkey.txt, sentence 1
+[2025-11-18 21:43:45] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:43:45] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:43:45] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:43:45] [DEBUG] Built WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:43:45] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:43:45] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:43:45] [DEBUG] Waiting for response from NM
+[2025-11-18 21:43:45] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:43:45] [DEBUG] NM approved write lock request
+[2025-11-18 21:43:45] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:43:45] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:43:45] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:43:45] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:43:45] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:43:45] [DEBUG] Built SS_WRITE_LOCK payload: 'monkey.txt|Saloni|1|'
+[2025-11-18 21:43:45] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:43:45] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:43:45] [DEBUG] Waiting for response from SS
+[2025-11-18 21:43:45] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 21:43:45] [DEBUG] SS approved write lock
+[2025-11-18 21:43:45] [DEBUG] Extracted session token: '1763482425_719885386'
+[2025-11-18 21:43:45] [INFO] Write lock acquired, session token: 1763482425_719885386
+[2025-11-18 21:43:45] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:44:13] [INFO] Client starting
+[2025-11-18 21:44:13] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:44:16] [INFO] Username validated: Saloni
+[2025-11-18 21:44:16] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:44:16] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:44:16] [INFO] Connected to Name Server
+[2025-11-18 21:44:16] [INFO] Successfully registered with Name Server
+[2025-11-18 21:44:24] [INFO] WRITE command: god.txt, sentence 1
+[2025-11-18 21:44:24] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:44:24] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:44:24] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:44:24] [DEBUG] Built WRITE_LOCK payload: 'god.txt|Saloni|1|'
+[2025-11-18 21:44:24] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:44:24] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:44:24] [DEBUG] Waiting for response from NM
+[2025-11-18 21:44:24] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:44:24] [DEBUG] NM approved write lock request
+[2025-11-18 21:44:24] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:44:24] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:44:24] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:44:24] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:44:24] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:44:24] [DEBUG] Built SS_WRITE_LOCK payload: 'god.txt|Saloni|1|'
+[2025-11-18 21:44:24] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:44:24] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:44:24] [DEBUG] Waiting for response from SS
+[2025-11-18 21:44:24] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:44:24] [DEBUG] SS approved write lock
+[2025-11-18 21:44:24] [DEBUG] Extracted session token: '1763482464_1649760492'
+[2025-11-18 21:44:24] [INFO] Write lock acquired, session token: 1763482464_1649760492
+[2025-11-18 21:44:24] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:44:36] [DEBUG] User input: '1 AAD . ooooohhh bhagawaaan'
+[2025-11-18 21:44:36] [INFO] Queued write op: index=1 text='AAD . ooooohhh bhagawaaan'
+[2025-11-18 21:44:36] [DEBUG] Total queued operations: 1
+[2025-11-18 21:44:40] [DEBUG] User input: 'READ god.txt'
+[2025-11-18 21:44:40] [DEBUG] Invalid input format
+[2025-11-18 21:44:52] [DEBUG] User input: 'READ god.txt'
+[2025-11-18 21:44:52] [DEBUG] Invalid input format
+[2025-11-18 21:44:58] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:44:58] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:44:58] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:44:58] [DEBUG] Built ETIRW base payload: 'god.txt|1|1763482464_1649760492|'
+[2025-11-18 21:44:58] [DEBUG] Added edit op 0: word_index=1, text='AAD . ooooohhh bhagawaaan'
+[2025-11-18 21:44:58] [DEBUG] Final ETIRW payload length: 60
+[2025-11-18 21:44:58] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:44:58] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:44:58] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:44:58] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|45'
+[2025-11-18 21:44:58] [INFO] Write operation completed successfully
+[2025-11-18 21:44:58] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:45:04] [INFO] READ command: god.txt
+[2025-11-18 21:45:04] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:45:04] [INFO] Connected to Storage Server
+[2025-11-18 21:45:04] [INFO] READ completed: god.txt
+[2025-11-18 21:45:39] [INFO] Client starting
+[2025-11-18 21:45:39] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:45:41] [INFO] Username validated: Saloni
+[2025-11-18 21:45:41] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:45:41] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:45:41] [INFO] Connected to Name Server
+[2025-11-18 21:45:41] [INFO] Successfully registered with Name Server
+[2025-11-18 21:45:54] [INFO] CREATE command: god2.txt
+[2025-11-18 21:45:54] [INFO] File created: god2.txt
+[2025-11-18 21:46:04] [INFO] WRITE command: god2.txt, sentence 0
+[2025-11-18 21:46:04] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:46:04] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:46:04] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:46:04] [DEBUG] Built WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:46:04] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:46:04] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:46:04] [DEBUG] Waiting for response from NM
+[2025-11-18 21:46:04] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:46:04] [DEBUG] NM approved write lock request
+[2025-11-18 21:46:04] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:46:04] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:46:04] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:46:04] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:46:04] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:46:04] [DEBUG] Built SS_WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:46:04] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:46:04] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:46:04] [DEBUG] Waiting for response from SS
+[2025-11-18 21:46:04] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 21:46:04] [DEBUG] SS approved write lock
+[2025-11-18 21:46:04] [DEBUG] Extracted session token: '1763482564_596516649'
+[2025-11-18 21:46:04] [INFO] Write lock acquired, session token: 1763482564_596516649
+[2025-11-18 21:46:04] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:46:23] [DEBUG] User input: '0 rm -rf'
+[2025-11-18 21:46:23] [INFO] Queued write op: index=0 text='rm -rf'
+[2025-11-18 21:46:23] [DEBUG] Total queued operations: 1
+[2025-11-18 21:46:25] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:46:25] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:46:25] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:46:25] [DEBUG] Built ETIRW base payload: 'god2.txt|0|1763482564_596516649|'
+[2025-11-18 21:46:25] [DEBUG] Added edit op 0: word_index=0, text='rm -rf'
+[2025-11-18 21:46:25] [DEBUG] Final ETIRW payload length: 41
+[2025-11-18 21:46:25] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:46:25] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:46:25] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:46:25] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|6'
+[2025-11-18 21:46:25] [INFO] Write operation completed successfully
+[2025-11-18 21:46:25] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:46:30] [INFO] READ command: god2.txt
+[2025-11-18 21:46:30] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:46:30] [INFO] Connected to Storage Server
+[2025-11-18 21:46:30] [INFO] READ completed: god2.txt
+[2025-11-18 21:46:44] [INFO] WRITE command: god2.txt, sentence 0
+[2025-11-18 21:46:44] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:46:44] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:46:44] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:46:44] [DEBUG] Built WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:46:44] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:46:44] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:46:44] [DEBUG] Waiting for response from NM
+[2025-11-18 21:46:44] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:46:44] [DEBUG] NM approved write lock request
+[2025-11-18 21:46:44] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:46:44] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:46:44] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:46:44] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:46:44] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:46:44] [DEBUG] Built SS_WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:46:44] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:46:44] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:46:44] [DEBUG] Waiting for response from SS
+[2025-11-18 21:46:44] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:46:44] [DEBUG] SS approved write lock
+[2025-11-18 21:46:44] [DEBUG] Extracted session token: '1763482604_1189641421'
+[2025-11-18 21:46:44] [INFO] Write lock acquired, session token: 1763482604_1189641421
+[2025-11-18 21:46:44] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:46:49] [DEBUG] User input: '0 sudo'
+[2025-11-18 21:46:49] [INFO] Queued write op: index=0 text='sudo'
+[2025-11-18 21:46:49] [DEBUG] Total queued operations: 1
+[2025-11-18 21:46:55] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:46:55] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:46:55] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:46:55] [DEBUG] Built ETIRW base payload: 'god2.txt|0|1763482604_1189641421|'
+[2025-11-18 21:46:55] [DEBUG] Added edit op 0: word_index=0, text='sudo'
+[2025-11-18 21:46:55] [DEBUG] Final ETIRW payload length: 40
+[2025-11-18 21:46:55] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:46:55] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:46:55] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:46:55] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|11'
+[2025-11-18 21:46:55] [INFO] Write operation completed successfully
+[2025-11-18 21:46:55] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:46:59] [INFO] READ command: god2.txt
+[2025-11-18 21:46:59] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:46:59] [INFO] Connected to Storage Server
+[2025-11-18 21:46:59] [INFO] READ completed: god2.txt
+[2025-11-18 21:47:14] [INFO] UNDO command: god2.txt
+[2025-11-18 21:47:14] [INFO] UNDO completed: god2.txt
+[2025-11-18 21:47:19] [INFO] READ command: god2.txt
+[2025-11-18 21:47:19] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:47:19] [INFO] Connected to Storage Server
+[2025-11-18 21:47:19] [INFO] READ completed: god2.txt
+[2025-11-18 21:47:25] [INFO] UNDO command: god2.txt
+[2025-11-18 21:47:25] [INFO] UNDO completed: god2.txt
+[2025-11-18 21:47:38] [INFO] INFO command: god2.txt
+[2025-11-18 21:48:21] [INFO] READ command: god2.txt
+[2025-11-18 21:48:21] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:48:21] [INFO] Connected to Storage Server
+[2025-11-18 21:48:21] [INFO] READ completed: god2.txt
+[2025-11-18 21:48:24] [INFO] INFO command: god2.txt
+[2025-11-18 21:48:34] [INFO] VIEW command: option=
+[2025-11-18 21:48:41] [INFO] DELETE command: monkey.txt
+[2025-11-18 21:48:41] [INFO] DELETE completed: monkey.txt
+[2025-11-18 21:48:43] [INFO] VIEW command: option=
+[2025-11-18 21:48:50] [INFO] LIST command
+[2025-11-18 21:49:06] [INFO] Client starting
+[2025-11-18 21:49:06] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:49:10] [INFO] Username validated: shravani
+[2025-11-18 21:49:10] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:49:10] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:49:10] [INFO] Connected to Name Server
+[2025-11-18 21:49:10] [INFO] Successfully registered with Name Server
+[2025-11-18 21:49:13] [INFO] LIST command
+[2025-11-18 21:49:26] [INFO] Client starting
+[2025-11-18 21:49:26] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:49:29] [INFO] Username validated: Saloni
+[2025-11-18 21:49:29] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:49:29] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:49:29] [INFO] Connected to Name Server
+[2025-11-18 21:49:29] [INFO] Successfully registered with Name Server
+[2025-11-18 21:49:31] [INFO] LIST command
+[2025-11-18 21:49:35] [INFO] Client starting
+[2025-11-18 21:49:35] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:49:37] [INFO] Username validated: Shravani
+[2025-11-18 21:49:37] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:49:37] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:49:37] [INFO] Connected to Name Server
+[2025-11-18 21:49:37] [INFO] Successfully registered with Name Server
+[2025-11-18 21:49:44] [INFO] LIST command
+[2025-11-18 21:49:49] [INFO] Client starting
+[2025-11-18 21:49:49] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:49:52] [INFO] Username validated: shravani
+[2025-11-18 21:49:52] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:49:52] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:49:52] [INFO] Connected to Name Server
+[2025-11-18 21:49:52] [INFO] Successfully registered with Name Server
+[2025-11-18 21:49:53] [INFO] LIST command
+[2025-11-18 21:50:00] [INFO] LIST command
+[2025-11-18 21:50:14] [INFO] LIST command
+[2025-11-18 21:50:18] [INFO] Client starting
+[2025-11-18 21:50:18] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:50:24] [INFO] Username validated: Shravani
+[2025-11-18 21:50:24] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:50:24] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:50:24] [INFO] Connected to Name Server
+[2025-11-18 21:50:24] [INFO] Successfully registered with Name Server
+[2025-11-18 21:50:25] [INFO] LIST command
+[2025-11-18 21:50:32] [INFO] LIST command
+[2025-11-18 21:50:34] [INFO] Client starting
+[2025-11-18 21:50:34] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:50:38] [INFO] Username validated: Saloni
+[2025-11-18 21:50:38] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:50:38] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:50:38] [INFO] Connected to Name Server
+[2025-11-18 21:50:38] [INFO] Successfully registered with Name Server
+[2025-11-18 21:50:40] [INFO] LIST command
+[2025-11-18 21:50:46] [INFO] Client starting
+[2025-11-18 21:50:46] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:50:48] [INFO] Username validated: Saloni
+[2025-11-18 21:50:48] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:50:48] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:50:48] [INFO] Connected to Name Server
+[2025-11-18 21:50:48] [INFO] Successfully registered with Name Server
+[2025-11-18 21:50:52] [INFO] INFO command: god2.txt
+[2025-11-18 21:51:11] [INFO] ADDACCESS command: perm=-R, file=god2.txt, user=Shravani
+[2025-11-18 21:51:11] [INFO] ADDACCESS completed
+[2025-11-18 21:51:25] [INFO] Client starting
+[2025-11-18 21:51:25] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:51:28] [INFO] Username validated: Shravani
+[2025-11-18 21:51:28] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:51:28] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:51:28] [INFO] Connected to Name Server
+[2025-11-18 21:51:28] [INFO] Successfully registered with Name Server
+[2025-11-18 21:51:29] [INFO] VIEW command: option=
+[2025-11-18 21:51:36] [INFO] INFO command: god2.txt
+[2025-11-18 21:51:43] [INFO] WRITE command: god2.txt, sentence 0
+[2025-11-18 21:51:43] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:51:43] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:51:43] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:51:43] [DEBUG] Built WRITE_LOCK payload: 'god2.txt|Shravani|0|'
+[2025-11-18 21:51:43] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:51:43] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:51:43] [DEBUG] Waiting for response from NM
+[2025-11-18 21:51:43] [DEBUG] Received response from NM: code=405, payload_len=19
+[2025-11-18 21:51:43] [ERROR] NM rejected write lock: Write access denied
+[2025-11-18 21:52:14] [INFO] ADDACCESS command: perm=-W, file=god2.txt, user=shravani
+[2025-11-18 21:52:14] [INFO] ADDACCESS completed
+[2025-11-18 21:52:18] [INFO] Client starting
+[2025-11-18 21:52:18] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:52:21] [INFO] Username validated: shravani
+[2025-11-18 21:52:21] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:52:21] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:52:21] [INFO] Connected to Name Server
+[2025-11-18 21:52:21] [INFO] Successfully registered with Name Server
+[2025-11-18 21:52:23] [INFO] VIEW command: option=
+[2025-11-18 21:52:27] [INFO] INFO command: god2.txt
+[2025-11-18 21:52:35] [INFO] WRITE command: god2.txt, sentence 0
+[2025-11-18 21:52:35] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:52:35] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:52:35] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:52:35] [DEBUG] Built WRITE_LOCK payload: 'god2.txt|shravani|0|'
+[2025-11-18 21:52:35] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:52:35] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:52:35] [DEBUG] Waiting for response from NM
+[2025-11-18 21:52:35] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:52:35] [DEBUG] NM approved write lock request
+[2025-11-18 21:52:35] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:52:35] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:52:35] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:52:35] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:52:35] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:52:35] [DEBUG] Built SS_WRITE_LOCK payload: 'god2.txt|shravani|0|'
+[2025-11-18 21:52:35] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:52:35] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:52:35] [DEBUG] Waiting for response from SS
+[2025-11-18 21:52:35] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:52:35] [DEBUG] SS approved write lock
+[2025-11-18 21:52:35] [DEBUG] Extracted session token: '1763482955_1804289383'
+[2025-11-18 21:52:35] [INFO] Write lock acquired, session token: 1763482955_1804289383
+[2025-11-18 21:52:35] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:52:37] [DEBUG] User input: '1 dsnfkjds'
+[2025-11-18 21:52:37] [INFO] Queued write op: index=1 text='dsnfkjds'
+[2025-11-18 21:52:37] [DEBUG] Total queued operations: 1
+[2025-11-18 21:52:39] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:52:39] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:52:39] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:52:39] [DEBUG] Built ETIRW base payload: 'god2.txt|0|1763482955_1804289383|'
+[2025-11-18 21:52:39] [DEBUG] Added edit op 0: word_index=1, text='dsnfkjds'
+[2025-11-18 21:52:39] [DEBUG] Final ETIRW payload length: 44
+[2025-11-18 21:52:39] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:52:39] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:52:39] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:52:39] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|20'
+[2025-11-18 21:52:39] [INFO] Write operation completed successfully
+[2025-11-18 21:52:39] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:52:43] [INFO] READ command: god2.txt
+[2025-11-18 21:52:43] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:52:43] [INFO] Connected to Storage Server
+[2025-11-18 21:52:43] [INFO] READ completed: god2.txt
+[2025-11-18 21:53:02] [INFO] REMACCESS command: file=god2.txt, user=shravani
+[2025-11-18 21:53:02] [INFO] REMACCESS completed
+[2025-11-18 21:53:05] [INFO] VIEW command: option=
+[2025-11-18 21:53:13] [INFO] INFO command: god2.txt
+[2025-11-18 21:54:10] [INFO] EXEC command: LMAO.txt
+[2025-11-18 21:54:11] [INFO] EXEC completed
+[2025-11-18 21:54:43] [INFO] EXEC command: LMAO2.txt
+[2025-11-18 21:55:17] [INFO] EXEC command: LMAO2.txt
+[2025-11-18 21:55:34] [INFO] EXEC command: god3.txt
+[2025-11-18 21:57:07] [INFO] CHECKPOINT command: god2.txt, tag=t1
+[2025-11-18 21:57:07] [INFO] CHECKPOINT completed: god2.txt with tag t1
+[2025-11-18 21:57:22] [INFO] VIEWCHECKPOINT command: god2.txt, tag=t1
+[2025-11-18 21:57:22] [INFO] VIEWCHECKPOINT completed: god2.txt tag t1
+[2025-11-18 21:57:34] [INFO] REVERT command: god2.txt, tag=t1
+[2025-11-18 21:57:34] [INFO] REVERT completed: god2.txt to tag t1
+[2025-11-18 21:57:42] [INFO] READ command: god2.txt
+[2025-11-18 21:57:42] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:57:42] [INFO] Connected to Storage Server
+[2025-11-18 21:57:42] [INFO] READ completed: god2.txt
+[2025-11-18 21:57:59] [INFO] CHECKPOINT command: god2.txt, tag=t1
+[2025-11-18 21:57:59] [INFO] CHECKPOINT completed: god2.txt with tag t1
+[2025-11-18 21:58:07] [INFO] WRITE command: god2.txt, sentence 0
+[2025-11-18 21:58:07] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:58:07] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:58:07] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:58:07] [DEBUG] Built WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:58:07] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:58:07] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:58:07] [DEBUG] Waiting for response from NM
+[2025-11-18 21:58:07] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:58:07] [DEBUG] NM approved write lock request
+[2025-11-18 21:58:07] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:58:07] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:58:07] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:58:07] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:58:07] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:58:07] [DEBUG] Built SS_WRITE_LOCK payload: 'god2.txt|Saloni|0|'
+[2025-11-18 21:58:07] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:58:07] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:58:07] [DEBUG] Waiting for response from SS
+[2025-11-18 21:58:07] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 21:58:07] [DEBUG] SS approved write lock
+[2025-11-18 21:58:07] [DEBUG] Extracted session token: '1763483287_846930886'
+[2025-11-18 21:58:07] [INFO] Write lock acquired, session token: 1763483287_846930886
+[2025-11-18 21:58:07] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 21:58:09] [DEBUG] User input: '0 kjdfnsdkj'
+[2025-11-18 21:58:09] [INFO] Queued write op: index=0 text='kjdfnsdkj'
+[2025-11-18 21:58:09] [DEBUG] Total queued operations: 1
+[2025-11-18 21:58:11] [DEBUG] User input: 'ETIRW'
+[2025-11-18 21:58:11] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 21:58:11] [DEBUG] Step 4: Committing write operations
+[2025-11-18 21:58:11] [DEBUG] Built ETIRW base payload: 'god2.txt|0|1763483287_846930886|'
+[2025-11-18 21:58:11] [DEBUG] Added edit op 0: word_index=0, text='kjdfnsdkj'
+[2025-11-18 21:58:11] [DEBUG] Final ETIRW payload length: 44
+[2025-11-18 21:58:11] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 21:58:11] [DEBUG] ETIRW request sent successfully
+[2025-11-18 21:58:11] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 21:58:11] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|30'
+[2025-11-18 21:58:11] [INFO] Write operation completed successfully
+[2025-11-18 21:58:11] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 21:58:44] [INFO] CHECKPOINT command: god2.txt, tag=t2
+[2025-11-18 21:58:44] [INFO] CHECKPOINT completed: god2.txt with tag t2
+[2025-11-18 21:58:55] [INFO] LISTCHECKPOINTS command: god2.txt
+[2025-11-18 21:58:55] [INFO] LISTCHECKPOINTS completed: god2.txt
+[2025-11-18 21:59:18] [INFO] Client starting
+[2025-11-18 21:59:18] [INFO] Name Server Address: 127.0.0.1:9999
+[2025-11-18 21:59:23] [INFO] Username validated: Saloni
+[2025-11-18 21:59:23] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 21:59:23] [INFO] Connected to Name Server on attempt 1
+[2025-11-18 21:59:23] [INFO] Connected to Name Server
+[2025-11-18 21:59:23] [INFO] Successfully registered with Name Server
+[2025-11-18 21:59:31] [INFO] CREATE command: god4.txt
+[2025-11-18 21:59:31] [INFO] File created: god4.txt
+[2025-11-18 21:59:38] [INFO] WRITE command: god4.txt, sentence 0
+[2025-11-18 21:59:38] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 21:59:38] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 21:59:38] [DEBUG] Connected to Name Server successfully
+[2025-11-18 21:59:38] [DEBUG] Built WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 21:59:38] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 21:59:38] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 21:59:38] [DEBUG] Waiting for response from NM
+[2025-11-18 21:59:38] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 21:59:38] [DEBUG] NM approved write lock request
+[2025-11-18 21:59:38] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 21:59:38] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 21:59:38] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 21:59:38] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 21:59:38] [INFO] Connected to Storage Server for write lock
+[2025-11-18 21:59:38] [DEBUG] Built SS_WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 21:59:38] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 21:59:38] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 21:59:38] [DEBUG] Waiting for response from SS
+[2025-11-18 21:59:38] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 21:59:38] [DEBUG] SS approved write lock
+[2025-11-18 21:59:38] [DEBUG] Extracted session token: '1763483378_1804289383'
+[2025-11-18 21:59:38] [INFO] Write lock acquired, session token: 1763483378_1804289383
+[2025-11-18 21:59:38] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 22:00:39] [DEBUG] User input: '0 echo "Hello world";'
+[2025-11-18 22:00:39] [INFO] Queued write op: index=0 text='echo "Hello world";'
+[2025-11-18 22:00:39] [DEBUG] Total queued operations: 1
+[2025-11-18 22:00:45] [DEBUG] User input: '1 ls;'
+[2025-11-18 22:00:45] [INFO] Queued write op: index=1 text='ls;'
+[2025-11-18 22:00:45] [DEBUG] Total queued operations: 2
+[2025-11-18 22:00:48] [DEBUG] User input: 'ETIRW'
+[2025-11-18 22:00:48] [INFO] ETIRW received. Sending 2 edits to SS.
+[2025-11-18 22:00:48] [DEBUG] Step 4: Committing write operations
+[2025-11-18 22:00:48] [DEBUG] Built ETIRW base payload: 'god4.txt|0|1763483378_1804289383|'
+[2025-11-18 22:00:48] [DEBUG] Added edit op 0: word_index=0, text='echo "Hello world";'
+[2025-11-18 22:00:48] [DEBUG] Added edit op 1: word_index=1, text='ls;'
+[2025-11-18 22:00:48] [DEBUG] Final ETIRW payload length: 61
+[2025-11-18 22:00:48] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 22:00:48] [DEBUG] ETIRW request sent successfully
+[2025-11-18 22:00:48] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 22:00:48] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|23'
+[2025-11-18 22:00:48] [INFO] Write operation completed successfully
+[2025-11-18 22:00:48] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 22:00:54] [INFO] EXEC command: god4.txt
+[2025-11-18 22:00:54] [INFO] EXEC completed
+[2025-11-18 22:01:11] [INFO] READ command: god4.txt
+[2025-11-18 22:01:11] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:01:11] [INFO] Connected to Storage Server
+[2025-11-18 22:01:11] [INFO] READ completed: god4.txt
+[2025-11-18 22:01:37] [INFO] DELETE command: god4.txt
+[2025-11-18 22:01:37] [INFO] DELETE completed: god4.txt
+[2025-11-18 22:01:40] [INFO] CREATE command: god4.txt
+[2025-11-18 22:01:40] [INFO] File created: god4.txt
+[2025-11-18 22:01:46] [INFO] WRITE command: god4.txt, sentence 0
+[2025-11-18 22:01:46] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 22:01:46] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 22:01:46] [DEBUG] Connected to Name Server successfully
+[2025-11-18 22:01:46] [DEBUG] Built WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:01:46] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 22:01:46] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 22:01:46] [DEBUG] Waiting for response from NM
+[2025-11-18 22:01:46] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 22:01:46] [DEBUG] NM approved write lock request
+[2025-11-18 22:01:46] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 22:01:46] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:01:46] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 22:01:46] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 22:01:46] [INFO] Connected to Storage Server for write lock
+[2025-11-18 22:01:46] [DEBUG] Built SS_WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:01:46] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 22:01:46] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 22:01:46] [DEBUG] Waiting for response from SS
+[2025-11-18 22:01:46] [DEBUG] Received response from SS: code=200, payload_len=21
+[2025-11-18 22:01:46] [DEBUG] SS approved write lock
+[2025-11-18 22:01:46] [DEBUG] Extracted session token: '1763483506_846930886'
+[2025-11-18 22:01:46] [INFO] Write lock acquired, session token: 1763483506_846930886
+[2025-11-18 22:01:46] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 22:01:56] [DEBUG] User input: '0 echo "Hello world";'
+[2025-11-18 22:01:56] [INFO] Queued write op: index=0 text='echo "Hello world";'
+[2025-11-18 22:01:56] [DEBUG] Total queued operations: 1
+[2025-11-18 22:02:08] [DEBUG] User input: 'ETIRW'
+[2025-11-18 22:02:08] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 22:02:08] [DEBUG] Step 4: Committing write operations
+[2025-11-18 22:02:08] [DEBUG] Built ETIRW base payload: 'god4.txt|0|1763483506_846930886|'
+[2025-11-18 22:02:08] [DEBUG] Added edit op 0: word_index=0, text='echo "Hello world";'
+[2025-11-18 22:02:08] [DEBUG] Final ETIRW payload length: 54
+[2025-11-18 22:02:08] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 22:02:08] [DEBUG] ETIRW request sent successfully
+[2025-11-18 22:02:08] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 22:02:08] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|19'
+[2025-11-18 22:02:08] [INFO] Write operation completed successfully
+[2025-11-18 22:02:08] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 22:02:13] [INFO] WRITE command: god4.txt, sentence 1
+[2025-11-18 22:02:13] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 22:02:13] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 22:02:13] [DEBUG] Connected to Name Server successfully
+[2025-11-18 22:02:13] [DEBUG] Built WRITE_LOCK payload: 'god4.txt|Saloni|1|'
+[2025-11-18 22:02:13] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 22:02:13] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 22:02:13] [DEBUG] Waiting for response from NM
+[2025-11-18 22:02:13] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 22:02:13] [DEBUG] NM approved write lock request
+[2025-11-18 22:02:13] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 22:02:13] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:02:13] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 22:02:13] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 22:02:13] [INFO] Connected to Storage Server for write lock
+[2025-11-18 22:02:13] [DEBUG] Built SS_WRITE_LOCK payload: 'god4.txt|Saloni|1|'
+[2025-11-18 22:02:13] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 22:02:13] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 22:02:13] [DEBUG] Waiting for response from SS
+[2025-11-18 22:02:13] [DEBUG] Received response from SS: code=415, payload_len=40
+[2025-11-18 22:02:13] [ERROR] SS rejected write lock: ERROR: Previous sentence not terminated.
+[2025-11-18 22:02:39] [INFO] WRITE command: god4.txt, sentence 0
+[2025-11-18 22:02:39] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 22:02:39] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 22:02:39] [DEBUG] Connected to Name Server successfully
+[2025-11-18 22:02:39] [DEBUG] Built WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:02:39] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 22:02:39] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 22:02:39] [DEBUG] Waiting for response from NM
+[2025-11-18 22:02:39] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 22:02:39] [DEBUG] NM approved write lock request
+[2025-11-18 22:02:39] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 22:02:39] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:02:39] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 22:02:39] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 22:02:39] [INFO] Connected to Storage Server for write lock
+[2025-11-18 22:02:39] [DEBUG] Built SS_WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:02:39] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 22:02:39] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 22:02:39] [DEBUG] Waiting for response from SS
+[2025-11-18 22:02:39] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 22:02:39] [DEBUG] SS approved write lock
+[2025-11-18 22:02:39] [DEBUG] Extracted session token: '1763483559_1681692777'
+[2025-11-18 22:02:39] [INFO] Write lock acquired, session token: 1763483559_1681692777
+[2025-11-18 22:02:39] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 22:02:43] [DEBUG] User input: '3 .'
+[2025-11-18 22:02:43] [INFO] Queued write op: index=3 text='.'
+[2025-11-18 22:02:43] [DEBUG] Total queued operations: 1
+[2025-11-18 22:02:46] [DEBUG] User input: 'ETIRW'
+[2025-11-18 22:02:46] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 22:02:46] [DEBUG] Step 4: Committing write operations
+[2025-11-18 22:02:46] [DEBUG] Built ETIRW base payload: 'god4.txt|0|1763483559_1681692777|'
+[2025-11-18 22:02:46] [DEBUG] Added edit op 0: word_index=3, text='.'
+[2025-11-18 22:02:46] [DEBUG] Final ETIRW payload length: 37
+[2025-11-18 22:02:46] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 22:02:46] [DEBUG] ETIRW request sent successfully
+[2025-11-18 22:02:46] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 22:02:46] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|21'
+[2025-11-18 22:02:46] [INFO] Write operation completed successfully
+[2025-11-18 22:02:46] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 22:02:49] [INFO] READ command: god4.txt
+[2025-11-18 22:02:49] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:02:49] [INFO] Connected to Storage Server
+[2025-11-18 22:02:49] [INFO] READ completed: god4.txt
+[2025-11-18 22:03:19] [INFO] UNDO command: god4.txt
+[2025-11-18 22:03:19] [INFO] UNDO completed: god4.txt
+[2025-11-18 22:03:23] [INFO] READ command: god4.txt
+[2025-11-18 22:03:23] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:03:23] [INFO] Connected to Storage Server
+[2025-11-18 22:03:23] [INFO] READ completed: god4.txt
+[2025-11-18 22:03:48] [INFO] WRITE command: god4.txt, sentence 0
+[2025-11-18 22:03:48] [DEBUG] === WRITE OPERATION START ===
+[2025-11-18 22:03:48] [DEBUG] Step 1: Connecting to Name Server for write lock
+[2025-11-18 22:03:48] [DEBUG] Connected to Name Server successfully
+[2025-11-18 22:03:48] [DEBUG] Built WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:03:48] [DEBUG] Sending WRITE_LOCK request to NM
+[2025-11-18 22:03:48] [DEBUG] WRITE_LOCK request sent successfully
+[2025-11-18 22:03:48] [DEBUG] Waiting for response from NM
+[2025-11-18 22:03:48] [DEBUG] Received response from NM: code=200, payload_len=15
+[2025-11-18 22:03:48] [DEBUG] NM approved write lock request
+[2025-11-18 22:03:48] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+[2025-11-18 22:03:48] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:03:48] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+[2025-11-18 22:03:48] [DEBUG] Connected to Storage Server successfully
+[2025-11-18 22:03:48] [INFO] Connected to Storage Server for write lock
+[2025-11-18 22:03:48] [DEBUG] Built SS_WRITE_LOCK payload: 'god4.txt|Saloni|0|'
+[2025-11-18 22:03:48] [DEBUG] Sending WRITE_LOCK request to SS
+[2025-11-18 22:03:48] [DEBUG] WRITE_LOCK request sent to SS successfully
+[2025-11-18 22:03:48] [DEBUG] Waiting for response from SS
+[2025-11-18 22:03:48] [DEBUG] Received response from SS: code=200, payload_len=22
+[2025-11-18 22:03:48] [DEBUG] SS approved write lock
+[2025-11-18 22:03:48] [DEBUG] Extracted session token: '1763483628_1714636915'
+[2025-11-18 22:03:48] [INFO] Write lock acquired, session token: 1763483628_1714636915
+[2025-11-18 22:03:48] [DEBUG] Step 3: Entering write mode for user input
+[2025-11-18 22:03:54] [DEBUG] User input: '3 ls;'
+[2025-11-18 22:03:54] [INFO] Queued write op: index=3 text='ls;'
+[2025-11-18 22:03:54] [DEBUG] Total queued operations: 1
+[2025-11-18 22:03:56] [DEBUG] User input: 'ETIRW'
+[2025-11-18 22:03:56] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 22:03:56] [DEBUG] Step 4: Committing write operations
+[2025-11-18 22:03:56] [DEBUG] Built ETIRW base payload: 'god4.txt|0|1763483628_1714636915|'
+[2025-11-18 22:03:56] [DEBUG] Added edit op 0: word_index=3, text='ls;'
+[2025-11-18 22:03:56] [DEBUG] Final ETIRW payload length: 39
+[2025-11-18 22:03:56] [DEBUG] Sending ETIRW request to SS
+[2025-11-18 22:03:56] [DEBUG] ETIRW request sent successfully
+[2025-11-18 22:03:56] [DEBUG] Waiting for ETIRW response from SS
+[2025-11-18 22:03:56] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked|23'
+[2025-11-18 22:03:56] [INFO] Write operation completed successfully
+[2025-11-18 22:03:56] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+[2025-11-18 22:04:00] [INFO] READ command: god4.txt
+[2025-11-18 22:04:00] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 22:04:00] [INFO] Connected to Storage Server
+[2025-11-18 22:04:00] [INFO] READ completed: god4.txt
+[2025-11-18 22:04:06] [INFO] EXEC command: god4.txt
+[2025-11-18 22:04:06] [INFO] EXEC completed

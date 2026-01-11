@@ -1,0 +1,96 @@
+[2025-11-18 03:51:53] [INFO] Client starting
+[2025-11-18 03:51:53] [INFO] Name Server Address: 127.0.0.1:9999
+Enter username: [2025-11-18 03:51:53] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 03:51:53] [INFO] Connected to Name Server
+SEND_DEBUG: Sending message - command=102, payload_len=6, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=6
+SEND_DEBUG: Payload content: 'user1|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7fffb52012c0
+SEND_DEBUG: Payload send result: sent=6, expected=6
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:51:53] [INFO] Successfully registered with Name Server
+Welcome, user1! You are now connected to the system.
+
+Enter commands (type 'EXIT' to quit):
+Available commands: VIEW, READ, CREATE, WRITE, DELETE, UNDO, INFO, STREAM, LIST, ADDACCESS, REMACCESS, EXEC
+
+> Unknown command: ---
+> [2025-11-18 03:51:54] [INFO] VIEW command: option=
+SEND_DEBUG: Sending message - command=103, payload_len=7, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=7
+SEND_DEBUG: Payload content: 'user1||'
+SEND_DEBUG: About to call send() with payload pointer: 0x7fffb5200ac0
+SEND_DEBUG: Payload send result: sent=7, expected=7
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+wowee.txt
+nuh_uh.txt
+
+
+> Unknown command: ---
+> [2025-11-18 03:51:56] [INFO] VIEW command: option=-a
+SEND_DEBUG: Sending message - command=103, payload_len=9, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=9
+SEND_DEBUG: Payload content: 'user1|-a|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7fffb5200ac0
+SEND_DEBUG: Payload send result: sent=9, expected=9
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+wowee.txt
+nuh_uh.txt
+grades.txt
+
+
+> Unknown command: ---
+> [2025-11-18 03:51:58] [INFO] VIEW command: option=-l
+SEND_DEBUG: Sending message - command=103, payload_len=9, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=9
+SEND_DEBUG: Payload content: 'user1|-l|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7fffb5200ac0
+SEND_DEBUG: Payload send result: sent=9, expected=9
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+FILENAME                       OWNER           MODIFIED        SIZE    
+------------------------------ --------------- --------------- --------
+wowee.txt                      user1           2025-11-18 03:51 0       
+nuh_uh.txt                     user1           2025-11-18 03:51 0       
+
+
+> Unknown command: ---
+> [2025-11-18 03:52:00] [INFO] VIEW command: option=-al
+SEND_DEBUG: Sending message - command=103, payload_len=10, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=10
+SEND_DEBUG: Payload content: 'user1|-al|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7fffb5200ac0
+SEND_DEBUG: Payload send result: sent=10, expected=10
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+FILENAME                       OWNER           MODIFIED        SIZE    
+------------------------------ --------------- --------------- --------
+wowee.txt                      user1           2025-11-18 03:51 0       
+nuh_uh.txt                     user1           2025-11-18 03:51 0       
+grades.txt                     user2           2025-11-18 03:51 0       
+
+
+> [2025-11-18 03:52:02] [INFO] Client exiting
+Goodbye!

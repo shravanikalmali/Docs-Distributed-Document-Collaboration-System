@@ -1,0 +1,401 @@
+[2025-11-18 03:43:16] [INFO] Client starting
+[2025-11-18 03:43:16] [INFO] Name Server Address: 127.0.0.1:9999
+Enter username: [2025-11-18 03:43:16] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 03:43:16] [INFO] Connected to Name Server
+SEND_DEBUG: Sending message - command=102, payload_len=7, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=7
+SEND_DEBUG: Payload content: 'user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e1a000
+SEND_DEBUG: Payload send result: sent=7, expected=7
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:16] [INFO] Successfully registered with Name Server
+Welcome, user10! You are now connected to the system.
+
+Enter commands (type 'EXIT' to quit):
+Available commands: VIEW, READ, CREATE, WRITE, DELETE, UNDO, INFO, STREAM, LIST, ADDACCESS, REMACCESS, EXEC
+
+> [2025-11-18 03:43:17] [INFO] CREATE command: test_file.txt
+SEND_DEBUG: Sending message - command=105, payload_len=21, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=21
+SEND_DEBUG: Payload content: 'test_file.txt|user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e19800
+SEND_DEBUG: Payload send result: sent=21, expected=21
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+File 'test_file.txt' created successfully!
+[2025-11-18 03:43:17] [INFO] File created: test_file.txt
+> [2025-11-18 03:43:18] [INFO] WRITE command: test_file.txt, sentence 0
+[2025-11-18 03:43:18] [DEBUG] === WRITE OPERATION START ===
+DEBUG: Starting WRITE for test_file.txt sentence 0
+[2025-11-18 03:43:18] [DEBUG] Step 1: Connecting to Name Server for write lock
+DEBUG: Step 1 - Connecting to Name Server
+[2025-11-18 03:43:18] [DEBUG] NM socket created: fd=4
+[2025-11-18 03:43:18] [DEBUG] Attempting to connect to NM at 127.0.0.1:9999
+DEBUG: Connecting to NM at 127.0.0.1:9999
+[2025-11-18 03:43:18] [DEBUG] Connected to Name Server successfully
+DEBUG: Connected to Name Server successfully
+[2025-11-18 03:43:18] [DEBUG] Built WRITE_LOCK payload: 'test_file.txt|user10|0|'
+DEBUG: Built NM payload: test_file.txt|user10|0|
+[2025-11-18 03:43:18] [DEBUG] Sending WRITE_LOCK request to NM
+DEBUG: Sending WRITE_LOCK to NM
+SEND_DEBUG: Sending message - command=106, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdb40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:18] [DEBUG] WRITE_LOCK request sent successfully
+DEBUG: WRITE_LOCK sent to NM successfully
+[2025-11-18 03:43:18] [DEBUG] Waiting for response from NM
+DEBUG: Waiting for NM response...
+[2025-11-18 03:43:18] [DEBUG] Received response from NM: code=200, payload_len=15
+DEBUG: Received NM response - code=200, payload_len=15
+[2025-11-18 03:43:18] [DEBUG] NM approved write lock request
+DEBUG: NM approved write lock
+[2025-11-18 03:43:18] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+DEBUG: Parsed SS info - IP=127.0.0.1, Port=8000
+[2025-11-18 03:43:18] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 03:43:18] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+DEBUG: Step 2 - Connecting to Storage Server at 127.0.0.1:8000
+[2025-11-18 03:43:18] [DEBUG] SS socket created: fd=4
+[2025-11-18 03:43:18] [DEBUG] Attempting to connect to SS at 127.0.0.1:8000
+DEBUG: Attempting SS connection...
+[2025-11-18 03:43:18] [DEBUG] Connected to Storage Server successfully
+DEBUG: Connected to Storage Server successfully
+[2025-11-18 03:43:18] [INFO] Connected to Storage Server for write lock
+[2025-11-18 03:43:18] [DEBUG] Built SS_WRITE_LOCK payload: 'test_file.txt|user10|0|'
+DEBUG: Built SS payload: test_file.txt|user10|0|
+[2025-11-18 03:43:18] [DEBUG] Sending WRITE_LOCK request to SS
+DEBUG: Sending WRITE_LOCK to SS
+SEND_DEBUG: Sending message - command=204, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdd40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:18] [DEBUG] WRITE_LOCK request sent to SS successfully
+DEBUG: WRITE_LOCK sent to SS successfully
+[2025-11-18 03:43:18] [DEBUG] Waiting for response from SS
+DEBUG: Waiting for SS response...
+[2025-11-18 03:43:18] [DEBUG] Received response from SS: code=200, payload_len=22
+DEBUG: Received SS response - code=200, payload_len=22
+[2025-11-18 03:43:18] [DEBUG] SS approved write lock
+DEBUG: SS approved write lock
+[2025-11-18 03:43:18] [DEBUG] Extracted session token: '1763417598_1804289383'
+DEBUG: Extracted session token: 1763417598_1804289383
+[2025-11-18 03:43:18] [INFO] Write lock acquired, session token: 1763417598_1804289383
+DEBUG: Write lock acquired successfully!
+[2025-11-18 03:43:18] [DEBUG] Step 3: Entering write mode for user input
+
+=== WRITE MODE (Type 'ETIRW' to finish) ===
+Editing sentence 0 of test_file.txt
+
+Commands:
+  <word_index> <text>
+Example: 1 Im just a mouse.
+
+  ETIRW                  - End edit and release lock
+> > Client: 1 This is the first sentence.
+[2025-11-18 03:43:19] [DEBUG] User input: '1 This is the first sentence.'
+[2025-11-18 03:43:19] [INFO] Queued write op: index=1 text='This is the first sentence.'
+[2025-11-18 03:43:19] [DEBUG] Total queued operations: 1
+> Client: ETIRW
+[2025-11-18 03:43:20] [DEBUG] User input: 'ETIRW'
+[2025-11-18 03:43:20] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 03:43:20] [DEBUG] Step 4: Committing write operations
+DEBUG POINT 1: Starting to build ETIRW payload
+DEBUG: ETIRW buffer size: 8192, current length: 27
+DEBUG POINT 2: Building base payload
+[2025-11-18 03:43:20] [DEBUG] Built ETIRW base payload: 'test_file.txt|0|1763417598_1804289383|'
+DEBUG POINT 3: Base payload built: test_file.txt|0|1763417598_1804289383|
+DEBUG POINT 4: Adding operation 0
+DEBUG POINT 5: Operation 0 buffer: 1|This is the first sentence.|
+DEBUG POINT 6: Added operation 0 successfully
+[2025-11-18 03:43:20] [DEBUG] Added edit op 0: word_index=1, text='This is the first sentence.'
+DEBUG POINT 7: Final payload built, about to send: test_file.txt|0|1763417598_1804289383|1|This is the first sentence.|
+[2025-11-18 03:43:20] [DEBUG] Final ETIRW payload length: 68
+[2025-11-18 03:43:20] [DEBUG] Sending ETIRW request to SS
+DEBUG: Checking socket status before ETIRW...
+DEBUG: Socket status OK
+DEBUG POINT 8: About to call send_message for ETIRW
+SEND_DEBUG: Sending message - command=206, payload_len=68, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=68
+SEND_DEBUG: Payload content: 'test_file.txt|0|1763417598_1804289383|1|This is the first sentence.|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfe9f0
+SEND_DEBUG: Payload send result: sent=68, expected=68
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+DEBUG POINT 9: ETIRW request sent successfully
+[2025-11-18 03:43:20] [DEBUG] ETIRW request sent successfully
+[2025-11-18 03:43:20] [DEBUG] Waiting for ETIRW response from SS
+DEBUG POINT 10: Waiting for ETIRW response from SS
+DEBUG POINT 11: Received ETIRW response: code=200
+[2025-11-18 03:43:20] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked'
+Write Successful!
+[2025-11-18 03:43:20] [INFO] Write operation completed successfully
+[2025-11-18 03:43:20] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+> [2025-11-18 03:43:21] [INFO] READ command: test_file.txt
+SEND_DEBUG: Sending message - command=104, payload_len=21, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=21
+SEND_DEBUG: Payload content: 'test_file.txt|user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e19600
+SEND_DEBUG: Payload send result: sent=21, expected=21
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:21] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 03:43:21] [INFO] Connected to Storage Server
+SEND_DEBUG: Sending message - command=203, payload_len=21, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=21
+SEND_DEBUG: Payload content: 'test_file.txt|user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e19800
+SEND_DEBUG: Payload send result: sent=21, expected=21
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+--- File Content ---
+This is the first sentence.
+--- End of File ---
+
+[2025-11-18 03:43:21] [INFO] READ completed: test_file.txt
+> [2025-11-18 03:43:22] [INFO] WRITE command: test_file.txt, sentence 1
+[2025-11-18 03:43:22] [DEBUG] === WRITE OPERATION START ===
+DEBUG: Starting WRITE for test_file.txt sentence 1
+[2025-11-18 03:43:22] [DEBUG] Step 1: Connecting to Name Server for write lock
+DEBUG: Step 1 - Connecting to Name Server
+[2025-11-18 03:43:22] [DEBUG] NM socket created: fd=4
+[2025-11-18 03:43:22] [DEBUG] Attempting to connect to NM at 127.0.0.1:9999
+DEBUG: Connecting to NM at 127.0.0.1:9999
+[2025-11-18 03:43:22] [DEBUG] Connected to Name Server successfully
+DEBUG: Connected to Name Server successfully
+[2025-11-18 03:43:22] [DEBUG] Built WRITE_LOCK payload: 'test_file.txt|user10|1|'
+DEBUG: Built NM payload: test_file.txt|user10|1|
+[2025-11-18 03:43:22] [DEBUG] Sending WRITE_LOCK request to NM
+DEBUG: Sending WRITE_LOCK to NM
+SEND_DEBUG: Sending message - command=106, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|1|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdb40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:22] [DEBUG] WRITE_LOCK request sent successfully
+DEBUG: WRITE_LOCK sent to NM successfully
+[2025-11-18 03:43:22] [DEBUG] Waiting for response from NM
+DEBUG: Waiting for NM response...
+[2025-11-18 03:43:22] [DEBUG] Received response from NM: code=200, payload_len=15
+DEBUG: Received NM response - code=200, payload_len=15
+[2025-11-18 03:43:22] [DEBUG] NM approved write lock request
+DEBUG: NM approved write lock
+[2025-11-18 03:43:22] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+DEBUG: Parsed SS info - IP=127.0.0.1, Port=8000
+[2025-11-18 03:43:22] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 03:43:22] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+DEBUG: Step 2 - Connecting to Storage Server at 127.0.0.1:8000
+[2025-11-18 03:43:22] [DEBUG] SS socket created: fd=4
+[2025-11-18 03:43:22] [DEBUG] Attempting to connect to SS at 127.0.0.1:8000
+DEBUG: Attempting SS connection...
+[2025-11-18 03:43:22] [DEBUG] Connected to Storage Server successfully
+DEBUG: Connected to Storage Server successfully
+[2025-11-18 03:43:22] [INFO] Connected to Storage Server for write lock
+[2025-11-18 03:43:22] [DEBUG] Built SS_WRITE_LOCK payload: 'test_file.txt|user10|1|'
+DEBUG: Built SS payload: test_file.txt|user10|1|
+[2025-11-18 03:43:22] [DEBUG] Sending WRITE_LOCK request to SS
+DEBUG: Sending WRITE_LOCK to SS
+SEND_DEBUG: Sending message - command=204, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|1|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdd40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:22] [DEBUG] WRITE_LOCK request sent to SS successfully
+DEBUG: WRITE_LOCK sent to SS successfully
+[2025-11-18 03:43:22] [DEBUG] Waiting for response from SS
+DEBUG: Waiting for SS response...
+[2025-11-18 03:43:22] [DEBUG] Received response from SS: code=200, payload_len=21
+DEBUG: Received SS response - code=200, payload_len=21
+[2025-11-18 03:43:22] [DEBUG] SS approved write lock
+DEBUG: SS approved write lock
+[2025-11-18 03:43:22] [DEBUG] Extracted session token: '1763417602_846930886'
+DEBUG: Extracted session token: 1763417602_846930886
+[2025-11-18 03:43:22] [INFO] Write lock acquired, session token: 1763417602_846930886
+DEBUG: Write lock acquired successfully!
+[2025-11-18 03:43:22] [DEBUG] Step 3: Entering write mode for user input
+
+=== WRITE MODE (Type 'ETIRW' to finish) ===
+Editing sentence 1 of test_file.txt
+
+Commands:
+  <word_index> <text>
+Example: 1 Im just a mouse.
+
+  ETIRW                  - End edit and release lock
+> > Client: 1 This is incomplete
+[2025-11-18 03:43:23] [DEBUG] User input: '1 This is incomplete'
+[2025-11-18 03:43:23] [INFO] Queued write op: index=1 text='This is incomplete'
+[2025-11-18 03:43:23] [DEBUG] Total queued operations: 1
+> Client: ETIRW
+[2025-11-18 03:43:24] [DEBUG] User input: 'ETIRW'
+[2025-11-18 03:43:24] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 03:43:24] [DEBUG] Step 4: Committing write operations
+DEBUG POINT 1: Starting to build ETIRW payload
+DEBUG: ETIRW buffer size: 8192, current length: 18
+DEBUG POINT 2: Building base payload
+[2025-11-18 03:43:24] [DEBUG] Built ETIRW base payload: 'test_file.txt|1|1763417602_846930886|'
+DEBUG POINT 3: Base payload built: test_file.txt|1|1763417602_846930886|
+DEBUG POINT 4: Adding operation 0
+DEBUG POINT 5: Operation 0 buffer: 1|This is incomplete|
+DEBUG POINT 6: Added operation 0 successfully
+[2025-11-18 03:43:24] [DEBUG] Added edit op 0: word_index=1, text='This is incomplete'
+DEBUG POINT 7: Final payload built, about to send: test_file.txt|1|1763417602_846930886|1|This is incomplete|
+[2025-11-18 03:43:24] [DEBUG] Final ETIRW payload length: 58
+[2025-11-18 03:43:24] [DEBUG] Sending ETIRW request to SS
+DEBUG: Checking socket status before ETIRW...
+DEBUG: Socket status OK
+DEBUG POINT 8: About to call send_message for ETIRW
+SEND_DEBUG: Sending message - command=206, payload_len=58, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=58
+SEND_DEBUG: Payload content: 'test_file.txt|1|1763417602_846930886|1|This is incomplete|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfe9f0
+SEND_DEBUG: Payload send result: sent=58, expected=58
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+DEBUG POINT 9: ETIRW request sent successfully
+[2025-11-18 03:43:24] [DEBUG] ETIRW request sent successfully
+[2025-11-18 03:43:24] [DEBUG] Waiting for ETIRW response from SS
+DEBUG POINT 10: Waiting for ETIRW response from SS
+DEBUG POINT 11: Received ETIRW response: code=200
+[2025-11-18 03:43:24] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked'
+Write Successful!
+[2025-11-18 03:43:24] [INFO] Write operation completed successfully
+[2025-11-18 03:43:24] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+> [2025-11-18 03:43:25] [INFO] READ command: test_file.txt
+SEND_DEBUG: Sending message - command=104, payload_len=21, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=21
+SEND_DEBUG: Payload content: 'test_file.txt|user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e19600
+SEND_DEBUG: Payload send result: sent=21, expected=21
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:25] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 03:43:25] [INFO] Connected to Storage Server
+SEND_DEBUG: Sending message - command=203, payload_len=21, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=21
+SEND_DEBUG: Payload content: 'test_file.txt|user10|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74e19800
+SEND_DEBUG: Payload send result: sent=21, expected=21
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+--- File Content ---
+This is the first sentence. This is incomplete
+--- End of File ---
+
+[2025-11-18 03:43:25] [INFO] READ completed: test_file.txt
+> [2025-11-18 03:43:26] [INFO] WRITE command: test_file.txt, sentence 2
+[2025-11-18 03:43:26] [DEBUG] === WRITE OPERATION START ===
+DEBUG: Starting WRITE for test_file.txt sentence 2
+[2025-11-18 03:43:26] [DEBUG] Step 1: Connecting to Name Server for write lock
+DEBUG: Step 1 - Connecting to Name Server
+[2025-11-18 03:43:26] [DEBUG] NM socket created: fd=4
+[2025-11-18 03:43:26] [DEBUG] Attempting to connect to NM at 127.0.0.1:9999
+DEBUG: Connecting to NM at 127.0.0.1:9999
+[2025-11-18 03:43:26] [DEBUG] Connected to Name Server successfully
+DEBUG: Connected to Name Server successfully
+[2025-11-18 03:43:26] [DEBUG] Built WRITE_LOCK payload: 'test_file.txt|user10|2|'
+DEBUG: Built NM payload: test_file.txt|user10|2|
+[2025-11-18 03:43:26] [DEBUG] Sending WRITE_LOCK request to NM
+DEBUG: Sending WRITE_LOCK to NM
+SEND_DEBUG: Sending message - command=106, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|2|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdb40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:26] [DEBUG] WRITE_LOCK request sent successfully
+DEBUG: WRITE_LOCK sent to NM successfully
+[2025-11-18 03:43:26] [DEBUG] Waiting for response from NM
+DEBUG: Waiting for NM response...
+[2025-11-18 03:43:26] [DEBUG] Received response from NM: code=200, payload_len=15
+DEBUG: Received NM response - code=200, payload_len=15
+[2025-11-18 03:43:26] [DEBUG] NM approved write lock request
+DEBUG: NM approved write lock
+[2025-11-18 03:43:26] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8000
+DEBUG: Parsed SS info - IP=127.0.0.1, Port=8000
+[2025-11-18 03:43:26] [INFO] SS location: 127.0.0.1:8000
+[2025-11-18 03:43:26] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+DEBUG: Step 2 - Connecting to Storage Server at 127.0.0.1:8000
+[2025-11-18 03:43:26] [DEBUG] SS socket created: fd=4
+[2025-11-18 03:43:26] [DEBUG] Attempting to connect to SS at 127.0.0.1:8000
+DEBUG: Attempting SS connection...
+[2025-11-18 03:43:26] [DEBUG] Connected to Storage Server successfully
+DEBUG: Connected to Storage Server successfully
+[2025-11-18 03:43:26] [INFO] Connected to Storage Server for write lock
+[2025-11-18 03:43:26] [DEBUG] Built SS_WRITE_LOCK payload: 'test_file.txt|user10|2|'
+DEBUG: Built SS payload: test_file.txt|user10|2|
+[2025-11-18 03:43:26] [DEBUG] Sending WRITE_LOCK request to SS
+DEBUG: Sending WRITE_LOCK to SS
+SEND_DEBUG: Sending message - command=204, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'test_file.txt|user10|2|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe74dfdd40
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 03:43:26] [DEBUG] WRITE_LOCK request sent to SS successfully
+DEBUG: WRITE_LOCK sent to SS successfully
+[2025-11-18 03:43:26] [DEBUG] Waiting for response from SS
+DEBUG: Waiting for SS response...
+[2025-11-18 03:43:26] [DEBUG] Received response from SS: code=415, payload_len=40
+DEBUG: Received SS response - code=415, payload_len=40
+Error acquiring write lock on SS: ERROR: Previous sentence not terminated.
+[2025-11-18 03:43:26] [ERROR] SS rejected write lock: ERROR: Previous sentence not terminated.
+> Unknown command: Should
+> [2025-11-18 03:43:30] [INFO] Client exiting
+Goodbye!

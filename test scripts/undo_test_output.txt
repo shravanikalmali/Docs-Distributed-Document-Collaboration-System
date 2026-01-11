@@ -1,0 +1,394 @@
+[2025-11-18 04:13:36] [INFO] Client starting
+[2025-11-18 04:13:36] [INFO] Name Server Address: 127.0.0.1:9999
+Enter username: [2025-11-18 04:13:36] [INFO] Registering with Name Server at 127.0.0.1:9999
+[2025-11-18 04:13:36] [INFO] Connected to Name Server
+SEND_DEBUG: Sending message - command=102, payload_len=9, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=9
+SEND_DEBUG: Payload content: 'undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad78660
+SEND_DEBUG: Payload send result: sent=9, expected=9
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:36] [INFO] Successfully registered with Name Server
+Welcome, undotest! You are now connected to the system.
+
+Enter commands (type 'EXIT' to quit):
+Available commands: VIEW, READ, CREATE, WRITE, DELETE, UNDO, INFO, STREAM, LIST, ADDACCESS, REMACCESS, EXEC
+
+> Unknown command: ===
+> [2025-11-18 04:13:37] [INFO] CREATE command: undo_test.txt
+SEND_DEBUG: Sending message - command=105, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+File 'undo_test.txt' created successfully!
+[2025-11-18 04:13:37] [INFO] File created: undo_test.txt
+> Unknown command: ===
+> [2025-11-18 04:13:38] [INFO] WRITE command: undo_test.txt, sentence 0
+[2025-11-18 04:13:38] [DEBUG] === WRITE OPERATION START ===
+DEBUG: Starting WRITE for undo_test.txt sentence 0
+[2025-11-18 04:13:38] [DEBUG] Step 1: Connecting to Name Server for write lock
+DEBUG: Step 1 - Connecting to Name Server
+[2025-11-18 04:13:38] [DEBUG] NM socket created: fd=4
+[2025-11-18 04:13:38] [DEBUG] Attempting to connect to NM at 127.0.0.1:9999
+DEBUG: Connecting to NM at 127.0.0.1:9999
+[2025-11-18 04:13:38] [DEBUG] Connected to Name Server successfully
+DEBUG: Connected to Name Server successfully
+[2025-11-18 04:13:38] [DEBUG] Built WRITE_LOCK payload: 'undo_test.txt|undotest|0|'
+DEBUG: Built NM payload: undo_test.txt|undotest|0|
+[2025-11-18 04:13:38] [DEBUG] Sending WRITE_LOCK request to NM
+DEBUG: Sending WRITE_LOCK to NM
+SEND_DEBUG: Sending message - command=106, payload_len=25, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=25
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5c1a0
+SEND_DEBUG: Payload send result: sent=25, expected=25
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:38] [DEBUG] WRITE_LOCK request sent successfully
+DEBUG: WRITE_LOCK sent to NM successfully
+[2025-11-18 04:13:38] [DEBUG] Waiting for response from NM
+DEBUG: Waiting for NM response...
+[2025-11-18 04:13:38] [DEBUG] Received response from NM: code=200, payload_len=15
+DEBUG: Received NM response - code=200, payload_len=15
+[2025-11-18 04:13:38] [DEBUG] NM approved write lock request
+DEBUG: NM approved write lock
+[2025-11-18 04:13:38] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8001
+DEBUG: Parsed SS info - IP=127.0.0.1, Port=8001
+[2025-11-18 04:13:38] [INFO] SS location: 127.0.0.1:8001
+[2025-11-18 04:13:38] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+DEBUG: Step 2 - Connecting to Storage Server at 127.0.0.1:8001
+[2025-11-18 04:13:38] [DEBUG] SS socket created: fd=4
+[2025-11-18 04:13:38] [DEBUG] Attempting to connect to SS at 127.0.0.1:8001
+DEBUG: Attempting SS connection...
+[2025-11-18 04:13:38] [DEBUG] Connected to Storage Server successfully
+DEBUG: Connected to Storage Server successfully
+[2025-11-18 04:13:38] [INFO] Connected to Storage Server for write lock
+[2025-11-18 04:13:38] [DEBUG] Built SS_WRITE_LOCK payload: 'undo_test.txt|undotest|0|'
+DEBUG: Built SS payload: undo_test.txt|undotest|0|
+[2025-11-18 04:13:38] [DEBUG] Sending WRITE_LOCK request to SS
+DEBUG: Sending WRITE_LOCK to SS
+SEND_DEBUG: Sending message - command=204, payload_len=25, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=25
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5c3a0
+SEND_DEBUG: Payload send result: sent=25, expected=25
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:38] [DEBUG] WRITE_LOCK request sent to SS successfully
+DEBUG: WRITE_LOCK sent to SS successfully
+[2025-11-18 04:13:38] [DEBUG] Waiting for response from SS
+DEBUG: Waiting for SS response...
+[2025-11-18 04:13:38] [DEBUG] Received response from SS: code=200, payload_len=22
+DEBUG: Received SS response - code=200, payload_len=22
+[2025-11-18 04:13:38] [DEBUG] SS approved write lock
+DEBUG: SS approved write lock
+[2025-11-18 04:13:38] [DEBUG] Extracted session token: '1763419418_1649760492'
+DEBUG: Extracted session token: 1763419418_1649760492
+[2025-11-18 04:13:38] [INFO] Write lock acquired, session token: 1763419418_1649760492
+DEBUG: Write lock acquired successfully!
+[2025-11-18 04:13:38] [DEBUG] Step 3: Entering write mode for user input
+
+=== WRITE MODE (Type 'ETIRW' to finish) ===
+Editing sentence 0 of undo_test.txt
+
+Commands:
+  <word_index> <text>
+Example: 1 Im just a mouse.
+
+  ETIRW                  - End edit and release lock
+> > Client: 0 rm -rf /
+[2025-11-18 04:13:39] [DEBUG] User input: '0 rm -rf /'
+[2025-11-18 04:13:39] [INFO] Queued write op: index=0 text='rm -rf /'
+[2025-11-18 04:13:39] [DEBUG] Total queued operations: 1
+> Client: ETIRW
+[2025-11-18 04:13:39] [DEBUG] User input: 'ETIRW'
+[2025-11-18 04:13:39] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 04:13:39] [DEBUG] Step 4: Committing write operations
+DEBUG POINT 1: Starting to build ETIRW payload
+DEBUG: ETIRW buffer size: 8192, current length: 8
+DEBUG POINT 2: Building base payload
+[2025-11-18 04:13:39] [DEBUG] Built ETIRW base payload: 'undo_test.txt|0|1763419418_1649760492|'
+DEBUG POINT 3: Base payload built: undo_test.txt|0|1763419418_1649760492|
+DEBUG POINT 4: Adding operation 0
+DEBUG POINT 5: Operation 0 buffer: 0|rm -rf /|
+DEBUG POINT 6: Added operation 0 successfully
+[2025-11-18 04:13:39] [DEBUG] Added edit op 0: word_index=0, text='rm -rf /'
+DEBUG POINT 7: Final payload built, about to send: undo_test.txt|0|1763419418_1649760492|0|rm -rf /|
+[2025-11-18 04:13:39] [DEBUG] Final ETIRW payload length: 49
+[2025-11-18 04:13:39] [DEBUG] Sending ETIRW request to SS
+DEBUG: Checking socket status before ETIRW...
+DEBUG: Socket status OK
+DEBUG POINT 8: About to call send_message for ETIRW
+SEND_DEBUG: Sending message - command=206, payload_len=49, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=49
+SEND_DEBUG: Payload content: 'undo_test.txt|0|1763419418_1649760492|0|rm -rf /|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5d050
+SEND_DEBUG: Payload send result: sent=49, expected=49
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+DEBUG POINT 9: ETIRW request sent successfully
+[2025-11-18 04:13:39] [DEBUG] ETIRW request sent successfully
+[2025-11-18 04:13:39] [DEBUG] Waiting for ETIRW response from SS
+DEBUG POINT 10: Waiting for ETIRW response from SS
+DEBUG POINT 11: Received ETIRW response: code=200
+[2025-11-18 04:13:39] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked'
+Write Successful!
+[2025-11-18 04:13:39] [INFO] Write operation completed successfully
+[2025-11-18 04:13:39] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+> Unknown command: ===
+> [2025-11-18 04:13:41] [INFO] READ command: undo_test.txt
+SEND_DEBUG: Sending message - command=104, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77c60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:41] [INFO] SS location: 127.0.0.1:8001
+[2025-11-18 04:13:41] [INFO] Connected to Storage Server
+SEND_DEBUG: Sending message - command=203, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+--- File Content ---
+rm -rf /
+--- End of File ---
+
+[2025-11-18 04:13:41] [INFO] READ completed: undo_test.txt
+> Unknown command: ===
+> [2025-11-18 04:13:43] [INFO] WRITE command: undo_test.txt, sentence 0
+[2025-11-18 04:13:43] [DEBUG] === WRITE OPERATION START ===
+DEBUG: Starting WRITE for undo_test.txt sentence 0
+[2025-11-18 04:13:43] [DEBUG] Step 1: Connecting to Name Server for write lock
+DEBUG: Step 1 - Connecting to Name Server
+[2025-11-18 04:13:43] [DEBUG] NM socket created: fd=4
+[2025-11-18 04:13:43] [DEBUG] Attempting to connect to NM at 127.0.0.1:9999
+DEBUG: Connecting to NM at 127.0.0.1:9999
+[2025-11-18 04:13:43] [DEBUG] Connected to Name Server successfully
+DEBUG: Connected to Name Server successfully
+[2025-11-18 04:13:43] [DEBUG] Built WRITE_LOCK payload: 'undo_test.txt|undotest|0|'
+DEBUG: Built NM payload: undo_test.txt|undotest|0|
+[2025-11-18 04:13:43] [DEBUG] Sending WRITE_LOCK request to NM
+DEBUG: Sending WRITE_LOCK to NM
+SEND_DEBUG: Sending message - command=106, payload_len=25, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=25
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5c1a0
+SEND_DEBUG: Payload send result: sent=25, expected=25
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:43] [DEBUG] WRITE_LOCK request sent successfully
+DEBUG: WRITE_LOCK sent to NM successfully
+[2025-11-18 04:13:43] [DEBUG] Waiting for response from NM
+DEBUG: Waiting for NM response...
+[2025-11-18 04:13:43] [DEBUG] Received response from NM: code=200, payload_len=15
+DEBUG: Received NM response - code=200, payload_len=15
+[2025-11-18 04:13:43] [DEBUG] NM approved write lock request
+DEBUG: NM approved write lock
+[2025-11-18 04:13:43] [DEBUG] Parsed SS info: IP=127.0.0.1, Port=8001
+DEBUG: Parsed SS info - IP=127.0.0.1, Port=8001
+[2025-11-18 04:13:43] [INFO] SS location: 127.0.0.1:8001
+[2025-11-18 04:13:43] [DEBUG] Step 2: Connecting to Storage Server for lock acquisition
+DEBUG: Step 2 - Connecting to Storage Server at 127.0.0.1:8001
+[2025-11-18 04:13:43] [DEBUG] SS socket created: fd=4
+[2025-11-18 04:13:43] [DEBUG] Attempting to connect to SS at 127.0.0.1:8001
+DEBUG: Attempting SS connection...
+[2025-11-18 04:13:43] [DEBUG] Connected to Storage Server successfully
+DEBUG: Connected to Storage Server successfully
+[2025-11-18 04:13:43] [INFO] Connected to Storage Server for write lock
+[2025-11-18 04:13:43] [DEBUG] Built SS_WRITE_LOCK payload: 'undo_test.txt|undotest|0|'
+DEBUG: Built SS payload: undo_test.txt|undotest|0|
+[2025-11-18 04:13:43] [DEBUG] Sending WRITE_LOCK request to SS
+DEBUG: Sending WRITE_LOCK to SS
+SEND_DEBUG: Sending message - command=204, payload_len=25, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=25
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|0|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5c3a0
+SEND_DEBUG: Payload send result: sent=25, expected=25
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:43] [DEBUG] WRITE_LOCK request sent to SS successfully
+DEBUG: WRITE_LOCK sent to SS successfully
+[2025-11-18 04:13:43] [DEBUG] Waiting for response from SS
+DEBUG: Waiting for SS response...
+[2025-11-18 04:13:43] [DEBUG] Received response from SS: code=200, payload_len=21
+DEBUG: Received SS response - code=200, payload_len=21
+[2025-11-18 04:13:43] [DEBUG] SS approved write lock
+DEBUG: SS approved write lock
+[2025-11-18 04:13:43] [DEBUG] Extracted session token: '1763419423_596516649'
+DEBUG: Extracted session token: 1763419423_596516649
+[2025-11-18 04:13:43] [INFO] Write lock acquired, session token: 1763419423_596516649
+DEBUG: Write lock acquired successfully!
+[2025-11-18 04:13:43] [DEBUG] Step 3: Entering write mode for user input
+
+=== WRITE MODE (Type 'ETIRW' to finish) ===
+Editing sentence 0 of undo_test.txt
+
+Commands:
+  <word_index> <text>
+Example: 1 Im just a mouse.
+
+  ETIRW                  - End edit and release lock
+> > Client: 0 sudo
+[2025-11-18 04:13:44] [DEBUG] User input: '0 sudo'
+[2025-11-18 04:13:44] [INFO] Queued write op: index=0 text='sudo'
+[2025-11-18 04:13:44] [DEBUG] Total queued operations: 1
+> Client: ETIRW
+[2025-11-18 04:13:45] [DEBUG] User input: 'ETIRW'
+[2025-11-18 04:13:45] [INFO] ETIRW received. Sending 1 edits to SS.
+[2025-11-18 04:13:45] [DEBUG] Step 4: Committing write operations
+DEBUG POINT 1: Starting to build ETIRW payload
+DEBUG: ETIRW buffer size: 8192, current length: 4
+DEBUG POINT 2: Building base payload
+[2025-11-18 04:13:45] [DEBUG] Built ETIRW base payload: 'undo_test.txt|0|1763419423_596516649|'
+DEBUG POINT 3: Base payload built: undo_test.txt|0|1763419423_596516649|
+DEBUG POINT 4: Adding operation 0
+DEBUG POINT 5: Operation 0 buffer: 0|sudo|
+DEBUG POINT 6: Added operation 0 successfully
+[2025-11-18 04:13:45] [DEBUG] Added edit op 0: word_index=0, text='sudo'
+DEBUG POINT 7: Final payload built, about to send: undo_test.txt|0|1763419423_596516649|0|sudo|
+[2025-11-18 04:13:45] [DEBUG] Final ETIRW payload length: 44
+[2025-11-18 04:13:45] [DEBUG] Sending ETIRW request to SS
+DEBUG: Checking socket status before ETIRW...
+DEBUG: Socket status OK
+DEBUG POINT 8: About to call send_message for ETIRW
+SEND_DEBUG: Sending message - command=206, payload_len=44, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=44
+SEND_DEBUG: Payload content: 'undo_test.txt|0|1763419423_596516649|0|sudo|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad5d050
+SEND_DEBUG: Payload send result: sent=44, expected=44
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+DEBUG POINT 9: ETIRW request sent successfully
+[2025-11-18 04:13:45] [DEBUG] ETIRW request sent successfully
+[2025-11-18 04:13:45] [DEBUG] Waiting for ETIRW response from SS
+DEBUG POINT 10: Waiting for ETIRW response from SS
+DEBUG POINT 11: Received ETIRW response: code=200
+[2025-11-18 04:13:45] [DEBUG] Received ETIRW response: code=200, payload='Write completed and unlocked'
+Write Successful!
+[2025-11-18 04:13:45] [INFO] Write operation completed successfully
+[2025-11-18 04:13:45] [DEBUG] === WRITE OPERATION END (SUCCESS) ===
+> Unknown command: ===
+> [2025-11-18 04:13:47] [INFO] READ command: undo_test.txt
+SEND_DEBUG: Sending message - command=104, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77c60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:47] [INFO] SS location: 127.0.0.1:8001
+[2025-11-18 04:13:47] [INFO] Connected to Storage Server
+SEND_DEBUG: Sending message - command=203, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+--- File Content ---
+sudo rm -rf /
+--- End of File ---
+
+[2025-11-18 04:13:47] [INFO] READ completed: undo_test.txt
+> Unknown command: ===
+> [2025-11-18 04:13:49] [INFO] UNDO command: undo_test.txt
+SEND_DEBUG: Sending message - command=107, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+SEND_DEBUG: Sending message - command=208, payload_len=14, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=14
+SEND_DEBUG: Payload content: 'undo_test.txt|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=14, expected=14
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+File 'undo_test.txt' restored from backup!
+[2025-11-18 04:13:49] [INFO] UNDO completed: undo_test.txt
+> Unknown command: ===
+> [2025-11-18 04:13:51] [INFO] READ command: undo_test.txt
+SEND_DEBUG: Sending message - command=104, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77c60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+[2025-11-18 04:13:51] [INFO] SS location: 127.0.0.1:8001
+[2025-11-18 04:13:51] [INFO] Connected to Storage Server
+SEND_DEBUG: Sending message - command=203, payload_len=23, socket_fd=4
+SEND_DEBUG: About to send header...
+SEND_DEBUG: Header send result: sent=8, expected=8
+SEND_DEBUG: Header sent successfully
+SEND_DEBUG: About to send payload, length=23
+SEND_DEBUG: Payload content: 'undo_test.txt|undotest|'
+SEND_DEBUG: About to call send() with payload pointer: 0x7ffe1ad77e60
+SEND_DEBUG: Payload send result: sent=23, expected=23
+SEND_DEBUG: Payload sent successfully
+SEND_DEBUG: Message sent successfully
+
+--- File Content ---
+rm -rf /
+--- End of File ---
+
+[2025-11-18 04:13:51] [INFO] READ completed: undo_test.txt
+> [2025-11-18 04:13:53] [INFO] Client exiting
+Goodbye!

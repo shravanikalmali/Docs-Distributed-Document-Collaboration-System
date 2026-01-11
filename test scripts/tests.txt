@@ -1,0 +1,178 @@
+A. VIEW
+
+1. No files in system
+INPUT: VIEW
+OUTPUT: No files accessible.
+
+2. VIEW -a
+
+3. VIEW -l
+
+4. VIEW -al
+
+5. VIEW -X
+OUTPUT: INCORRECT
+
+6. view
+OUTPUT: incorrect
+
+
+B. READ
+
+1. READ filename
+
+2. READ non existent filename
+OUTPUT: not found
+
+3. If an user doesn't have READ OR WRITE access over a file, they shouldn't be able to READ it.
+4. WRITE, STREAM also they shouldnt be able to.
+
+5. READ empty.txt
+OUTPUT: 
+
+
+C. CREATE
+
+1. CREATE filename
+OUTPUT: CREATED SUCCESSFULLY
+
+2. FILE filename_that_already_exists
+OUTPUT: ALREADY EXISTS
+
+3. CREATE 
+OUTPUT: REQUIRES FILENAME
+
+4. Handle when two users try to create file at the same time with same name (Only one should get to create ir right)
+
+
+
+D. WRITE
+
+1. File has->Hello world. This is a test.
+Bash-> WRITE test.txt 0
+   1 universe
+   ETIRW
+Output->Hello universe world. This is a test.
+
+2. File has->The quick brown fox jumps over the lazy dog.
+Bash->WRITE multi.txt 0
+	1 slow
+	3 red
+	5 crawls
+	ETIRW
+OUTPUT-> The slow quick brown red fox jumps crawls over the lazy dog.
+
+3. FILE-> The quick brown fox.
+Bash->WRITE test.txt 0
+1 slow
+2 red
+3 cat
+ETIRW
+OUTPUT-> The slow quick red brown cat fox
+
+4. Initial File Content: is a sentence.
+
+bash
+WRITE test.txt 0
+0 This
+ETIRW
+Expected Result: This is a sentence.
+
+5. Initial File Content: This is a
+
+bash
+WRITE test.txt 0
+3 sentence
+ETIRW
+Expected Result: This is a sentence.
+
+6. Initial File Content: Start here.
+
+bash
+WRITE test.txt 0
+1 Umm... actually!
+ETIRW
+Expected Result: Start Umm... actuallly! here.
+
+7. Initial File Content: Only one sentence.
+
+bash
+WRITE test.txt 5
+0 test
+ETIRW
+Expected Result: ERROR: Sentence index out of range
+
+8. User A: WRITE file.txt 0 (acquires lock)
+User B: WRITE file.txt 0 (immediately after)
+Expected Result: User B gets ERROR: Sentence locked by another user
+
+9. nitial File Content: Sentence one. Sentence two.
+Scenario:
+
+User A: WRITE file.txt 0 (locks sentence 0)
+
+User B: WRITE file.txt 1 (simultaneously)
+Expected Result: Both succeed (different sentences)
+
+10. Initial File Content: Important data.
+Scenario:
+
+User A: WRITE file.txt 0 (locks sentence)
+
+User B: READ file.txt (during lock)
+Expected Result: User B reads original content (not partially updated
+
+11. Initial File Content: Reference example.
+
+bash
+WRITE test.txt 0
+1 e.g. sample
+ETIRW
+Expected Result: Reference e.g. sample.
+
+12. Initial File Content: Start. End.
+
+bash
+WRITE test.txt 0
+1 middle! Next?
+ETIRW
+Expected Result: Start middle! Next? End.
+
+13. Setup: User has only read access
+
+bash
+WRITE protected.txt 0
+1 unauthorized
+ETIRW
+Expected Result: ERROR: Write access denied
+
+14. Setup: User has write access
+
+bash
+WRITE allowed.txt 0
+1 authorized
+ETIRW
+Expected Result: Success
+
+15. Scenario: Client acquires lock, starts updates, then disconnects
+Expected Result: Lock timeout after reasonable period, sentence unlocked
+
+16. WRITE file.txt not_a_number
+Expected Result: ERROR: Invalid sentence number
+
+17. Scenario: User starts WRITE but never sends ETIRW
+Expected Result: Automatic lock timeout after configured period
+
+18. File->Im just a mouse. I dont like T-T PNS
+Bash->
+Client: WRITE mouse.txt 0  # Inserting multiple times into a sentence
+Client: 3 deeply mistaken hollow lil gei-fwen # New sentence : Im just a deeply mistaken hollow lil gei-fwen pocket-sized mouse.
+Client: 5 pocket-sized  # New sentence : Im just a deeply mistaken hollow pocket-sized lil gei-fwen mouse.
+Client: ETIRW
+Write Successful!
+OUTPUT-> Im just a deeply mistaken hollow pocket-sized lil gei-fwen mouse. I dont like T-T PNS
+
+E. INFO
+
+1. 
+
